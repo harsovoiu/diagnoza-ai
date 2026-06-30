@@ -1,0 +1,650 @@
+{
+  "FRM": {
+    "KOMFORTSCHLIESSUNG_TRAP": {
+      "offset": 0,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Comfort close sunroof via remote"
+    },
+    "REGEN_SCHLIESSEN": {
+      "offset": 1,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Auto close windows/sunroof when rain detected"
+    },
+    "SCHLIESSEN_NACH_KOMP_FB": {
+      "offset": 2,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Close after comfort via remote"
+    },
+    "COMING_HOME_LEUCHTEN": {
+      "offset": 3,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Coming home lights activation"
+    },
+    "WEGFAHRSPERRE_HELL_TFL": {
+      "offset": 4,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Daytime running light via blocking"
+    },
+    "HELLIGKEIT_TAGFAHRLICHT": {
+      "offset": 5,
+      "block": 0,
+      "values": {
+        "wert_01": "0A",
+        "wert_02": "14",
+        "wert_03": "1E"
+      },
+      "description": "DRL brightness level"
+    },
+    "BLINKER_ZYKLEN_ANZAHL": {
+      "offset": 6,
+      "block": 0,
+      "values": {
+        "1": "01",
+        "2": "02",
+        "3": "03",
+        "4": "04",
+        "5": "05"
+      },
+      "description": "Number of blinker cycles"
+    },
+    "CORNERING_LIGHT": {
+      "offset": 7,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Cornering fog light activation"
+    },
+    "KOMFORTOEFFNEN_FB": {
+      "offset": 8,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Comfort open windows via remote"
+    },
+    "KOMFORTSCHLIESSEN_FB": {
+      "offset": 9,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Comfort close windows via remote"
+    },
+    "FENSTERHEBER_OFFEN_WARN": {
+      "offset": 10,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Window open warning on dash"
+    },
+    "VERRIEGELN_AUTOMATISCH": {
+      "offset": 11,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Auto lock doors when driving"
+    },
+    "ENTRIEGELN_AUS_ZUENDUNG": {
+      "offset": 12,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Auto unlock when ignition off"
+    },
+    "TUEROEFFNEN_WARNUNG": {
+      "offset": 13,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Door open warning"
+    },
+    "AUSSENSPIEGEL_KLAPPEN": {
+      "offset": 14,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Fold mirrors on lock"
+    },
+    "START_STOP_MEMORY": {
+      "offset": 15,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Save start-stop last state"
+    },
+    "GURTWARNUNG_DEAKTIV": {
+      "offset": 16,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Disable seatbelt chime"
+    },
+    "HUBSCHIEBEDACH_KLAPPEN": {
+      "offset": 17,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Fold sunroof on lock"
+    },
+    "RECHTSVERKEHR_LINKSVERKEHR": {
+      "offset": 18,
+      "block": 0,
+      "values": {
+        "rechts": "00",
+        "links": "01"
+      },
+      "description": "Right/left hand traffic headlight adjust"
+    },
+    "M_HEIZUNG_SITZHEIZUNG": {
+      "offset": 0,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Seat heating memory"
+    },
+    "LENKRADHEIZUNG_MEMORY": {
+      "offset": 1,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Steering wheel heating memory"
+    },
+    "AUTOMATIK_LICHT": {
+      "offset": 2,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Automatic light activation"
+    },
+    "NEBELNEBELSCHLUSSLEUCHTE": {
+      "offset": 3,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Rear fog light activation"
+    },
+    "TAGFAHRLICHT_AUS": {
+      "offset": 4,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "DRL off option"
+    },
+    "BATTERIE_LEER_WARNUNG": {
+      "offset": 5,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Battery discharge warning"
+    },
+    "REGENLIGHT_SENSOR": {
+      "offset": 6,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Rain light sensor sensitivity"
+    },
+    "PARKLICHT_AUTOMATIK": {
+      "offset": 7,
+      "block": 1,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Auto parking light"
+    }
+  },
+  "CAS": {
+    "KOMFORTSCHLIESSUNG": {
+      "offset": 0,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Comfort close windows/sunroof via remote"
+    },
+    "FENSTERHEBER_DAUER": {
+      "offset": 1,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Window lifter duration after lock"
+    },
+    "SCHLUESSEL_ENTRIEGELN": {
+      "offset": 2,
+      "block": 0,
+      "values": {
+        "alle": "00",
+        "fahrer": "01"
+      },
+      "description": "Key unlock all or only driver"
+    },
+    "AUTOMATIK_VERRIEGELUNG": {
+      "offset": 3,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Auto lock at speed"
+    },
+    "START_STOP_DEAKTIV": {
+      "offset": 4,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Enable/disable start-stop"
+    },
+    "AUSSENSPIEGEL_ANSTEUERN": {
+      "offset": 5,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Mirror control activation"
+    },
+    "REGENSENSOR_EMPFINDLICH": {
+      "offset": 6,
+      "block": 0,
+      "values": {
+        "niedrig": "00",
+        "mittel": "01",
+        "hoch": "02"
+      },
+      "description": "Rain sensor sensitivity setting"
+    },
+    "KOMFORTOEFFNEN_FB": {
+      "offset": 7,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Comfort open via remote"
+    },
+    "BEIFAHRER_FENSTER_SPERREN": {
+      "offset": 8,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Block passenger window control"
+    },
+    "KINDERSICHERUNG_AUTOMATIK": {
+      "offset": 9,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Auto child lock"
+    },
+    "NOTRUEF_SIGNAL": {
+      "offset": 10,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Emergency call signal activation"
+    },
+    "WARNBLINKER_BEI_BREMSE": {
+      "offset": 11,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Hazard lights on heavy braking"
+    }
+  },
+  "KOMBI": {
+    "GURTWARNUNG": {
+      "offset": 0,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Seatbelt warning on/off"
+    },
+    "START_STOP_HINWEIS": {
+      "offset": 1,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Start-stop display in cluster"
+    },
+    "KLEMMWEG_ANZEIGE": {
+      "offset": 2,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Terminal status display"
+    },
+    "BATTERIE_SPANNUNG": {
+      "offset": 3,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Battery voltage display in cluster"
+    },
+    "DIGITAL_TACHO": {
+      "offset": 4,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Digital speedometer display"
+    },
+    "ECO_DISPLAY": {
+      "offset": 5,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Eco driving display"
+    },
+    "CHECK_CONTROL_TEXTE": {
+      "offset": 6,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Check control text messages"
+    },
+    "OELTEMPERATUR_ANZEIGE": {
+      "offset": 7,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Oil temperature display"
+    },
+    "BEGRUESSUNGSANIMATION": {
+      "offset": 8,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Welcome animation in cluster"
+    },
+    "LIMIT_GESCHWINDIGKEIT": {
+      "offset": 9,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Speed limit display"
+    },
+    "NAVI_ANZEIGE_KOMBI": {
+      "offset": 10,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Navigation display in cluster"
+    }
+  },
+  "DME": {
+    "SOUND_SYMPOSIUM": {
+      "offset": 0,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Active sound design"
+    },
+    "FAHRSCHULE_MODE": {
+      "offset": 1,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Driving school mode limiter"
+    },
+    "DREHZAHLBEGRENZER": {
+      "offset": 2,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "RPM limiter activation"
+    },
+    "SOUND_START": {
+      "offset": 3,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Enhanced engine start sound"
+    },
+    "DYNAMIK_ANZEIGE": {
+      "offset": 4,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Dynamic performance display"
+    },
+    "LIMIT_ANZEIGE": {
+      "offset": 5,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Speed limit indicator in DME"
+    },
+    "SPORT_ANZEIGE": {
+      "offset": 6,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Sport display gauges"
+    }
+  },
+  "EGS": {
+    "START_VERRIEGELUNG": {
+      "offset": 0,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Gear lock on start"
+    },
+    "SCHALTPUNKT_SPORT": {
+      "offset": 1,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Sport shift points"
+    },
+    "SCHALTPUNKT_KOMFORT": {
+      "offset": 2,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Comfort shift points"
+    },
+    "WINTER_MODE": {
+      "offset": 3,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Winter driving mode"
+    },
+    "ANHANGER_MODE": {
+      "offset": 4,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Trailer mode shift pattern"
+    },
+    "KICKDOWN_DEAKTIV": {
+      "offset": 5,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Disable kickdown function"
+    },
+    "SCHALTANZEIGE": {
+      "offset": 6,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Gear indicator display"
+    }
+  },
+  "DSC": {
+    "SOFT_SPORT_MODUS": {
+      "offset": 0,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Sport mode softer DSC"
+    },
+    "ANHANGER_STABILISIERUNG": {
+      "offset": 1,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Trailer stability control"
+    },
+    "DSC_OFF_MEMORY": {
+      "offset": 2,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Save DSC Off state"
+    },
+    "RDC_ANZEIGE": {
+      "offset": 3,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Tire pressure display"
+    },
+    "ABS_SCHWELLE": {
+      "offset": 4,
+      "block": 0,
+      "values": {
+        "niedrig": "00",
+        "mittel": "01",
+        "hoch": "02"
+      },
+      "description": "ABS threshold sensitivity"
+    },
+    "BREMSASSISTENT": {
+      "offset": 5,
+      "block": 0,
+      "values": {
+        "nicht_aktiv": "00",
+        "aktiv": "01"
+      },
+      "description": "Brake assistant activation"
+    }
+  }
+}

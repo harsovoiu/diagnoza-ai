@@ -1,0 +1,4624 @@
+{
+  "P0010": {
+    "system": "DME",
+    "description": "Intake Camshaft Position Actuator Circuit Bank 1",
+    "causes": [
+      "VANOS solenoid faulty",
+      "Wiring",
+      "DME fault"
+    ],
+    "severity": 3
+  },
+  "P0011": {
+    "system": "DME",
+    "description": "Intake Camshaft Timing Over-Advanced Bank 1",
+    "causes": [
+      "VANOS stuck advanced",
+      "Oil pressure high",
+      "Timing chain jumped"
+    ],
+    "severity": 4
+  },
+  "P0012": {
+    "system": "DME",
+    "description": "Intake Camshaft Timing Over-Retarded Bank 1",
+    "causes": [
+      "VANOS stuck retarded",
+      "Timing chain stretched",
+      "Low oil pressure",
+      "Cam bearing ledge worn"
+    ],
+    "severity": 4
+  },
+  "P0016": {
+    "system": "DME",
+    "description": "Crank-Cam Correlation Bank 1 Sensor A",
+    "causes": [
+      "Timing chain jumped",
+      "Chain tensioner faulty",
+      "Cam/crank sensor faulty"
+    ],
+    "severity": 5
+  },
+  "P0087": {
+    "system": "DME",
+    "description": "Fuel Rail Pressure Too Low",
+    "causes": [
+      "Fuel pump faulty",
+      "Filter clogged",
+      "Pressure regulator",
+      "Fuel leak"
+    ],
+    "severity": 4
+  },
+  "P0088": {
+    "system": "DME",
+    "description": "Fuel Rail Pressure Too High",
+    "causes": [
+      "Regulator stuck",
+      "Return line blocked",
+      "Fuel pump overrun"
+    ],
+    "severity": 3
+  },
+  "P0100": {
+    "system": "DME",
+    "description": "MAF Circuit Malfunction",
+    "causes": [
+      "MAF sensor faulty",
+      "Intake leak after MAF",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0101": {
+    "system": "DME",
+    "description": "MAF Circuit Range/Performance",
+    "causes": [
+      "MAF contaminated",
+      "Intake air leak",
+      "Air filter clogged"
+    ],
+    "severity": 2
+  },
+  "P0102": {
+    "system": "DME",
+    "description": "MAF Circuit Low Input",
+    "causes": [
+      "MAF faulty",
+      "Short to ground"
+    ],
+    "severity": 3
+  },
+  "P0103": {
+    "system": "DME",
+    "description": "MAF Circuit High Input",
+    "causes": [
+      "MAF faulty",
+      "Short to power"
+    ],
+    "severity": 3
+  },
+  "P0115": {
+    "system": "DME",
+    "description": "ECT Circuit",
+    "causes": [
+      "ECT sensor faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0116": {
+    "system": "DME",
+    "description": "ECT Range/Performance",
+    "causes": [
+      "Thermostat stuck open",
+      "Sensor slow response"
+    ],
+    "severity": 2
+  },
+  "P0117": {
+    "system": "DME",
+    "description": "ECT Low Input",
+    "causes": [
+      "Short to ground",
+      "Sensor short"
+    ],
+    "severity": 2
+  },
+  "P0118": {
+    "system": "DME",
+    "description": "ECT High Input",
+    "causes": [
+      "Short to power",
+      "Open circuit"
+    ],
+    "severity": 2
+  },
+  "P0120": {
+    "system": "DME",
+    "description": "Throttle Position Sensor Circuit",
+    "causes": [
+      "TPS faulty",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P0121": {
+    "system": "DME",
+    "description": "Throttle/Pedal Position Range",
+    "causes": [
+      "Throttle body sticking",
+      "Accelerator pedal sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0122": {
+    "system": "DME",
+    "description": "Throttle Position Low",
+    "causes": [
+      "Short to ground",
+      "Sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0123": {
+    "system": "DME",
+    "description": "Throttle Position High",
+    "causes": [
+      "Short to power",
+      "Sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0128": {
+    "system": "DME",
+    "description": "Coolant Thermostat Below Temp",
+    "causes": [
+      "Thermostat stuck open",
+      "ECT sensor faulty"
+    ],
+    "severity": 2
+  },
+  "P0130": {
+    "system": "DME",
+    "description": "O2 Circuit Bank 1 Sensor 1",
+    "causes": [
+      "O2 sensor faulty",
+      "Wiring",
+      "Exhaust leak"
+    ],
+    "severity": 3
+  },
+  "P0131": {
+    "system": "DME",
+    "description": "O2 Low Bank 1 Sensor 1",
+    "causes": [
+      "O2 faulty",
+      "Short",
+      "Lean mixture"
+    ],
+    "severity": 3
+  },
+  "P0132": {
+    "system": "DME",
+    "description": "O2 High Bank 1 Sensor 1",
+    "causes": [
+      "O2 faulty",
+      "Short to power",
+      "Rich mixture"
+    ],
+    "severity": 3
+  },
+  "P0133": {
+    "system": "DME",
+    "description": "O2 Slow Response Bank 1 Sensor 1",
+    "causes": [
+      "O2 sensor aging",
+      "Contamination",
+      "Exhaust leak"
+    ],
+    "severity": 2
+  },
+  "P0134": {
+    "system": "DME",
+    "description": "O2 No Activity Bank 1 Sensor 1",
+    "causes": [
+      "O2 dead",
+      "Wiring open",
+      "Heater circuit fault"
+    ],
+    "severity": 3
+  },
+  "P0135": {
+    "system": "DME",
+    "description": "O2 Heater Circuit Bank 1 Sensor 1",
+    "causes": [
+      "Heater element faulty",
+      "Fuse blown",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0136": {
+    "system": "DME",
+    "description": "O2 Circuit Bank 1 Sensor 2",
+    "causes": [
+      "O2 sensor faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0171": {
+    "system": "DME",
+    "description": "System Too Lean Bank 1",
+    "causes": [
+      "Vacuum leak",
+      "MAF faulty",
+      "Fuel pressure low",
+      "Injector clogged",
+      "O2 faulty"
+    ],
+    "severity": 3
+  },
+  "P0172": {
+    "system": "DME",
+    "description": "System Too Rich Bank 1",
+    "causes": [
+      "Fuel pressure high",
+      "MAF faulty",
+      "Injector leaking",
+      "EVAP fault"
+    ],
+    "severity": 3
+  },
+  "P0174": {
+    "system": "DME",
+    "description": "System Too Lean Bank 2",
+    "causes": [
+      "Vacuum leak",
+      "MAF faulty",
+      "Fuel pressure"
+    ],
+    "severity": 3
+  },
+  "P0175": {
+    "system": "DME",
+    "description": "System Too Rich Bank 2",
+    "causes": [
+      "Fuel pressure high",
+      "Injector leak"
+    ],
+    "severity": 3
+  },
+  "P0190": {
+    "system": "DME",
+    "description": "Fuel Rail Pressure Sensor Circuit",
+    "causes": [
+      "Sensor faulty",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 4
+  },
+  "P0191": {
+    "system": "DME",
+    "description": "Fuel Rail Pressure Sensor Range",
+    "causes": [
+      "Sensor drift",
+      "Pressure irregular"
+    ],
+    "severity": 3
+  },
+  "P0192": {
+    "system": "DME",
+    "description": "Fuel Rail Pressure Sensor Low",
+    "causes": [
+      "Short to ground",
+      "Sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0193": {
+    "system": "DME",
+    "description": "Fuel Rail Pressure Sensor High",
+    "causes": [
+      "Short to power",
+      "Sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0201": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 1",
+    "causes": [
+      "Injector faulty",
+      "Wiring open",
+      "DME driver"
+    ],
+    "severity": 3
+  },
+  "P0202": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 2",
+    "causes": [
+      "Injector faulty",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P0203": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 3",
+    "causes": [
+      "Injector faulty"
+    ],
+    "severity": 3
+  },
+  "P0204": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 4",
+    "causes": [
+      "Injector faulty"
+    ],
+    "severity": 3
+  },
+  "P0205": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 5",
+    "causes": [
+      "Injector faulty"
+    ],
+    "severity": 3
+  },
+  "P0206": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 6",
+    "causes": [
+      "Injector faulty"
+    ],
+    "severity": 3
+  },
+  "P0207": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 7",
+    "causes": [
+      "Injector faulty"
+    ],
+    "severity": 3
+  },
+  "P0208": {
+    "system": "DME",
+    "description": "Injector Circuit Cyl 8",
+    "causes": [
+      "Injector faulty"
+    ],
+    "severity": 3
+  },
+  "P0217": {
+    "system": "DME",
+    "description": "Engine Overheated",
+    "causes": [
+      "Coolant leak",
+      "Water pump failed",
+      "Thermostat stuck closed",
+      "Radiator fan fault"
+    ],
+    "severity": 5
+  },
+  "P0234": {
+    "system": "DME",
+    "description": "Turbo Overboost",
+    "causes": [
+      "Wastegate stuck closed",
+      "Boost sensor faulty",
+      "Boost solenoid faulty"
+    ],
+    "severity": 4
+  },
+  "P0235": {
+    "system": "DME",
+    "description": "Turbo Boost Sensor Circuit",
+    "causes": [
+      "Sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0236": {
+    "system": "DME",
+    "description": "Turbo Boost Sensor Range",
+    "causes": [
+      "Sensor drift",
+      "Boost leak"
+    ],
+    "severity": 3
+  },
+  "P0238": {
+    "system": "DME",
+    "description": "Turbo Boost Sensor High",
+    "causes": [
+      "Short to power",
+      "Sensor faulty"
+    ],
+    "severity": 2
+  },
+  "P0243": {
+    "system": "DME",
+    "description": "Turbo Wastegate Solenoid A Circuit",
+    "causes": [
+      "Solenoid faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0244": {
+    "system": "DME",
+    "description": "Turbo Wastegate Solenoid A Range",
+    "causes": [
+      "Wastegate stuck",
+      "Solenoid slow"
+    ],
+    "severity": 3
+  },
+  "P0299": {
+    "system": "DME",
+    "description": "Turbo Underboost",
+    "causes": [
+      "Boost leak",
+      "Wastegate stuck open",
+      "Turbo failed",
+      "Charge air hose leak"
+    ],
+    "severity": 4
+  },
+  "P0300": {
+    "system": "DME",
+    "description": "Random/Multiple Cylinder Misfire",
+    "causes": [
+      "Spark plugs worn",
+      "Coils faulty",
+      "Vacuum leak",
+      "Fuel pressure",
+      "Compression low"
+    ],
+    "severity": 4
+  },
+  "P0301": {
+    "system": "DME",
+    "description": "Cylinder 1 Misfire",
+    "causes": [
+      "Spark plug",
+      "Ignition coil",
+      "Injector",
+      "Low compression"
+    ],
+    "severity": 4
+  },
+  "P0302": {
+    "system": "DME",
+    "description": "Cylinder 2 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0303": {
+    "system": "DME",
+    "description": "Cylinder 3 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0304": {
+    "system": "DME",
+    "description": "Cylinder 4 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0305": {
+    "system": "DME",
+    "description": "Cylinder 5 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0306": {
+    "system": "DME",
+    "description": "Cylinder 6 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0307": {
+    "system": "DME",
+    "description": "Cylinder 7 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0308": {
+    "system": "DME",
+    "description": "Cylinder 8 Misfire",
+    "causes": [
+      "Spark plug",
+      "Coil",
+      "Injector"
+    ],
+    "severity": 4
+  },
+  "P0325": {
+    "system": "DME",
+    "description": "Knock Sensor 1 Circuit Bank 1",
+    "causes": [
+      "Knock sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0330": {
+    "system": "DME",
+    "description": "Knock Sensor 2 Circuit Bank 2",
+    "causes": [
+      "Knock sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0335": {
+    "system": "DME",
+    "description": "Crank Position Sensor Circuit",
+    "causes": [
+      "Crank sensor faulty",
+      "Wiring",
+      "ECU"
+    ],
+    "severity": 4
+  },
+  "P0336": {
+    "system": "DME",
+    "description": "Crank Sensor Range",
+    "causes": [
+      "Sensor gap wrong",
+      "Trigger wheel damaged"
+    ],
+    "severity": 4
+  },
+  "P0340": {
+    "system": "DME",
+    "description": "Cam Position Sensor Circuit Bank 1",
+    "causes": [
+      "Cam sensor faulty",
+      "Wiring",
+      "Timing issue"
+    ],
+    "severity": 4
+  },
+  "P0341": {
+    "system": "DME",
+    "description": "Cam Sensor Range Bank 1",
+    "causes": [
+      "Sensor gap",
+      "Trigger wheel"
+    ],
+    "severity": 3
+  },
+  "P0351": {
+    "system": "DME",
+    "description": "Ignition Coil A Circuit",
+    "causes": [
+      "Coil 1 faulty"
+    ],
+    "severity": 3
+  },
+  "P0352": {
+    "system": "DME",
+    "description": "Ignition Coil B Circuit",
+    "causes": [
+      "Coil 2 faulty"
+    ],
+    "severity": 3
+  },
+  "P0353": {
+    "system": "DME",
+    "description": "Ignition Coil C Circuit",
+    "causes": [
+      "Coil 3 faulty"
+    ],
+    "severity": 3
+  },
+  "P0354": {
+    "system": "DME",
+    "description": "Ignition Coil D Circuit",
+    "causes": [
+      "Coil 4 faulty"
+    ],
+    "severity": 3
+  },
+  "P0355": {
+    "system": "DME",
+    "description": "Ignition Coil E Circuit",
+    "causes": [
+      "Coil 5 faulty"
+    ],
+    "severity": 3
+  },
+  "P0356": {
+    "system": "DME",
+    "description": "Ignition Coil F Circuit",
+    "causes": [
+      "Coil 6 faulty"
+    ],
+    "severity": 3
+  },
+  "P0400": {
+    "system": "DME",
+    "description": "EGR Flow Malfunction",
+    "causes": [
+      "EGR valve stuck",
+      "EGR cooler clogged",
+      "DPF diff pressure"
+    ],
+    "severity": 3
+  },
+  "P0401": {
+    "system": "DME",
+    "description": "EGR Flow Insufficient",
+    "causes": [
+      "EGR valve carbon buildup",
+      "EGR cooler blocked"
+    ],
+    "severity": 3
+  },
+  "P0402": {
+    "system": "DME",
+    "description": "EGR Flow Excessive",
+    "causes": [
+      "EGR valve stuck open"
+    ],
+    "severity": 3
+  },
+  "P0403": {
+    "system": "DME",
+    "description": "EGR Control Circuit",
+    "causes": [
+      "EGR solenoid faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0410": {
+    "system": "DME",
+    "description": "Secondary Air Injection System",
+    "causes": [
+      "Air pump faulty",
+      "Valve stuck",
+      "Hose leak"
+    ],
+    "severity": 3
+  },
+  "P0411": {
+    "system": "DME",
+    "description": "Secondary Air Incorrect Flow",
+    "causes": [
+      "Air pump weak",
+      "Valve stuck closed"
+    ],
+    "severity": 3
+  },
+  "P0420": {
+    "system": "DME",
+    "description": "Catalyst Efficiency Below Threshold Bank 1",
+    "causes": [
+      "Catalytic converter failed",
+      "O2 faulty",
+      "Exhaust leak"
+    ],
+    "severity": 4
+  },
+  "P0430": {
+    "system": "DME",
+    "description": "Catalyst Efficiency Below Threshold Bank 2",
+    "causes": [
+      "Catalytic converter failed",
+      "O2 faulty"
+    ],
+    "severity": 4
+  },
+  "P0440": {
+    "system": "DME",
+    "description": "EVAP System Malfunction",
+    "causes": [
+      "Gas cap loose",
+      "EVAP leak",
+      "Purge valve stuck"
+    ],
+    "severity": 2
+  },
+  "P0441": {
+    "system": "DME",
+    "description": "EVAP Incorrect Purge Flow",
+    "causes": [
+      "Purge valve faulty",
+      "Leak"
+    ],
+    "severity": 2
+  },
+  "P0442": {
+    "system": "DME",
+    "description": "EVAP Small Leak",
+    "causes": [
+      "Gas cap seal",
+      "EVAP hose leak",
+      "Charcoal canister"
+    ],
+    "severity": 2
+  },
+  "P0443": {
+    "system": "DME",
+    "description": "EVAP Purge Valve Circuit",
+    "causes": [
+      "Purge solenoid faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0455": {
+    "system": "DME",
+    "description": "EVAP Large Leak",
+    "causes": [
+      "Gas cap open",
+      "Hose disconnected",
+      "Canister cracked"
+    ],
+    "severity": 2
+  },
+  "P0456": {
+    "system": "DME",
+    "description": "EVAP Very Small Leak",
+    "causes": [
+      "Gas cap seal worn",
+      "Minor hose crack"
+    ],
+    "severity": 1
+  },
+  "P0480": {
+    "system": "DME",
+    "description": "Cooling Fan 1 Control Circuit",
+    "causes": [
+      "Fan motor faulty",
+      "Relay",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0481": {
+    "system": "DME",
+    "description": "Cooling Fan 2 Control Circuit",
+    "causes": [
+      "Fan motor faulty",
+      "Relay"
+    ],
+    "severity": 3
+  },
+  "P0500": {
+    "system": "DME",
+    "description": "Vehicle Speed Sensor Circuit",
+    "causes": [
+      "VSS faulty",
+      "Wiring",
+      "ABS sensor"
+    ],
+    "severity": 2
+  },
+  "P0505": {
+    "system": "DME",
+    "description": "Idle Control System",
+    "causes": [
+      "Idle valve",
+      "Throttle body dirty",
+      "Vacuum leak"
+    ],
+    "severity": 3
+  },
+  "P0506": {
+    "system": "DME",
+    "description": "Idle Speed Lower Than Expected",
+    "causes": [
+      "Throttle body dirty",
+      "Vacuum leak"
+    ],
+    "severity": 2
+  },
+  "P0507": {
+    "system": "DME",
+    "description": "Idle Speed Higher Than Expected",
+    "causes": [
+      "Vacuum leak",
+      "Idle control faulty"
+    ],
+    "severity": 2
+  },
+  "P0520": {
+    "system": "DME",
+    "description": "Oil Pressure Sensor Circuit",
+    "causes": [
+      "Oil pressure sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0521": {
+    "system": "DME",
+    "description": "Oil Pressure Range",
+    "causes": [
+      "Low oil pressure",
+      "Oil pump faulty",
+      "Wrong viscosity"
+    ],
+    "severity": 5
+  },
+  "P0522": {
+    "system": "DME",
+    "description": "Oil Pressure Low",
+    "causes": [
+      "Low oil level",
+      "Oil pump failed",
+      "Bearing wear"
+    ],
+    "severity": 5
+  },
+  "P0560": {
+    "system": "DME",
+    "description": "System Voltage",
+    "causes": [
+      "Battery faulty",
+      "Alternator faulty",
+      "Voltage regulator"
+    ],
+    "severity": 3
+  },
+  "P0562": {
+    "system": "DME",
+    "description": "System Voltage Low",
+    "causes": [
+      "Battery discharged",
+      "Alternator failed"
+    ],
+    "severity": 3
+  },
+  "P0563": {
+    "system": "DME",
+    "description": "System Voltage High",
+    "causes": [
+      "Alternator overcharging",
+      "Regulator failed"
+    ],
+    "severity": 4
+  },
+  "P0571": {
+    "system": "DME",
+    "description": "Brake Switch Circuit",
+    "causes": [
+      "Brake light switch faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0597": {
+    "system": "DME",
+    "description": "Thermostat Heater Control Circuit",
+    "causes": [
+      "Thermostat heater faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0600": {
+    "system": "DME",
+    "description": "Serial Comm Link",
+    "causes": [
+      "CAN bus fault",
+      "ECU lost comm"
+    ],
+    "severity": 3
+  },
+  "P0601": {
+    "system": "DME",
+    "description": "ECU Internal Memory Checksum Error",
+    "causes": [
+      "ECU internal fault",
+      "Corrupted flash"
+    ],
+    "severity": 5
+  },
+  "P0602": {
+    "system": "DME",
+    "description": "ECU Programming Error",
+    "causes": [
+      "Incorrect flash",
+      "ECU failure"
+    ],
+    "severity": 5
+  },
+  "P0604": {
+    "system": "DME",
+    "description": "ECU RAM Error",
+    "causes": [
+      "ECU internal fault"
+    ],
+    "severity": 5
+  },
+  "P0605": {
+    "system": "DME",
+    "description": "ECU ROM Error",
+    "causes": [
+      "ECU internal fault",
+      "Flash corruption"
+    ],
+    "severity": 5
+  },
+  "P0606": {
+    "system": "DME",
+    "description": "ECU Processor Fault",
+    "causes": [
+      "ECU defective",
+      "Overvoltage damage"
+    ],
+    "severity": 5
+  },
+  "P0615": {
+    "system": "DME",
+    "description": "Starter Relay Circuit",
+    "causes": [
+      "Starter relay faulty",
+      "Wiring",
+      "CAS/EIS signal"
+    ],
+    "severity": 3
+  },
+  "P0627": {
+    "system": "DME",
+    "description": "Fuel Pump A Control Circuit",
+    "causes": [
+      "Fuel pump relay",
+      "Fuel pump module",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "P0628": {
+    "system": "DME",
+    "description": "Fuel Pump A Low",
+    "causes": [
+      "Short to ground",
+      "Fuel pump relay"
+    ],
+    "severity": 3
+  },
+  "P0629": {
+    "system": "DME",
+    "description": "Fuel Pump A High",
+    "causes": [
+      "Short to power"
+    ],
+    "severity": 3
+  },
+  "P0630": {
+    "system": "DME",
+    "description": "VIN Not Programmed or Mismatch",
+    "causes": [
+      "ECU replaced without coding",
+      "VIN mismatch"
+    ],
+    "severity": 4
+  },
+  "P0638": {
+    "system": "DME",
+    "description": "Throttle Actuator Range",
+    "causes": [
+      "Throttle body sticking",
+      "Actuator faulty"
+    ],
+    "severity": 3
+  },
+  "P0641": {
+    "system": "DME",
+    "description": "Sensor Ref Voltage A Circuit",
+    "causes": [
+      "5V reference short",
+      "Sensor shorted"
+    ],
+    "severity": 3
+  },
+  "P0642": {
+    "system": "DME",
+    "description": "Sensor Ref Voltage A Low",
+    "causes": [
+      "Short to ground on reference"
+    ],
+    "severity": 3
+  },
+  "P0643": {
+    "system": "DME",
+    "description": "Sensor Ref Voltage A High",
+    "causes": [
+      "Short to power on reference"
+    ],
+    "severity": 3
+  },
+  "P0650": {
+    "system": "DME",
+    "description": "MIL Circuit",
+    "causes": [
+      "MIL bulb faulty",
+      "Wiring",
+      "Cluster fault"
+    ],
+    "severity": 1
+  },
+  "P0660": {
+    "system": "DME",
+    "description": "Intake Manifold Tuning Valve Bank 1",
+    "causes": [
+      "DISA valve faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0670": {
+    "system": "DME",
+    "description": "Glow Plug Module Circuit",
+    "causes": [
+      "Glow plug module faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0671": {
+    "system": "DME",
+    "description": "Glow Plug Circuit Cyl 1",
+    "causes": [
+      "Glow plug faulty"
+    ],
+    "severity": 2
+  },
+  "P0672": {
+    "system": "DME",
+    "description": "Glow Plug Circuit Cyl 2",
+    "causes": [
+      "Glow plug faulty"
+    ],
+    "severity": 2
+  },
+  "P0673": {
+    "system": "DME",
+    "description": "Glow Plug Circuit Cyl 3",
+    "causes": [
+      "Glow plug faulty"
+    ],
+    "severity": 2
+  },
+  "P0674": {
+    "system": "DME",
+    "description": "Glow Plug Circuit Cyl 4",
+    "causes": [
+      "Glow plug faulty"
+    ],
+    "severity": 2
+  },
+  "P0685": {
+    "system": "DME",
+    "description": "ECU Power Relay Control Circuit",
+    "causes": [
+      "Main relay faulty",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "P10A0": {
+    "system": "DME",
+    "description": "VANOS Intake Solenoid Circuit",
+    "causes": [
+      "VANOS solenoid faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P10A1": {
+    "system": "DME",
+    "description": "VANOS Exhaust Solenoid Circuit",
+    "causes": [
+      "Exhaust VANOS solenoid faulty"
+    ],
+    "severity": 3
+  },
+  "P10A2": {
+    "system": "DME",
+    "description": "VANOS Intake Stuck",
+    "causes": [
+      "VANOS unit mechanical fault",
+      "Oil pressure"
+    ],
+    "severity": 4
+  },
+  "P10A3": {
+    "system": "DME",
+    "description": "VANOS Exhaust Stuck",
+    "causes": [
+      "Exhaust VANOS mechanical fault"
+    ],
+    "severity": 4
+  },
+  "P10B0": {
+    "system": "DME",
+    "description": "Valvetronic Motor Circuit",
+    "causes": [
+      "Valvetronic motor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P10B3": {
+    "system": "DME",
+    "description": "Valvetronic Range/Performance",
+    "causes": [
+      "Eccentric shaft stuck"
+    ],
+    "severity": 3
+  },
+  "P10B4": {
+    "system": "DME",
+    "description": "Valvetronic Adaptation Required",
+    "causes": [
+      "Valvetronic needs relearn after service"
+    ],
+    "severity": 2
+  },
+  "P2002": {
+    "system": "DME",
+    "description": "DPF Efficiency Below Threshold",
+    "causes": [
+      "DPF clogged",
+      "Diff pressure sensor faulty"
+    ],
+    "severity": 4
+  },
+  "P2003": {
+    "system": "DME",
+    "description": "DPF Soot Accumulation",
+    "causes": [
+      "DPF regeneration incomplete",
+      "Short trips"
+    ],
+    "severity": 3
+  },
+  "P2006": {
+    "system": "DME",
+    "description": "DPF Diff Pressure Sensor Low",
+    "causes": [
+      "Short to ground",
+      "Sensor faulty"
+    ],
+    "severity": 2
+  },
+  "P2007": {
+    "system": "DME",
+    "description": "DPF Diff Pressure Sensor High",
+    "causes": [
+      "Short to power",
+      "DPF clogged"
+    ],
+    "severity": 3
+  },
+  "P2008": {
+    "system": "DME",
+    "description": "DPF Temp Sensor Circuit",
+    "causes": [
+      "DPF temp sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P2013": {
+    "system": "DME",
+    "description": "DPF Forced Regeneration Required",
+    "causes": [
+      "DPF regen needed via diagnostic tool"
+    ],
+    "severity": 3
+  },
+  "P2030": {
+    "system": "DME",
+    "description": "AdBlue/SCR System",
+    "causes": [
+      "AdBlue level low",
+      "SCR catalyst faulty",
+      "Pump faulty"
+    ],
+    "severity": 3
+  },
+  "P2034": {
+    "system": "DME",
+    "description": "AdBlue Dosing Valve Circuit",
+    "causes": [
+      "Dosing valve faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P2036": {
+    "system": "DME",
+    "description": "AdBlue Dosing Pump Circuit",
+    "causes": [
+      "Dosing pump faulty",
+      "Relay",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P2038": {
+    "system": "DME",
+    "description": "AdBlue Heater Circuit",
+    "causes": [
+      "AdBlue heater faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P2042": {
+    "system": "DME",
+    "description": "SCR NOx Conversion Low",
+    "causes": [
+      "SCR catalyst efficiency",
+      "Dosing issue"
+    ],
+    "severity": 3
+  },
+  "P2045": {
+    "system": "DME",
+    "description": "AdBlue Empty - Engine Limited",
+    "causes": [
+      "AdBlue level critically low",
+      "Refill required"
+    ],
+    "severity": 4
+  },
+  "P2452": {
+    "system": "DME",
+    "description": "DPF Pressure Sensor Circuit",
+    "causes": [
+      "DPF pressure sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P2453": {
+    "system": "DME",
+    "description": "DPF Pressure Sensor Range",
+    "causes": [
+      "Sensor drift"
+    ],
+    "severity": 2
+  },
+  "P2454": {
+    "system": "DME",
+    "description": "DPF Pressure Sensor Low",
+    "causes": [
+      "Short to ground"
+    ],
+    "severity": 2
+  },
+  "P2455": {
+    "system": "DME",
+    "description": "DPF Pressure Sensor High",
+    "causes": [
+      "Short to power",
+      "DPF clogged"
+    ],
+    "severity": 3
+  },
+  "P2463": {
+    "system": "DME",
+    "description": "DPF Soot Accumulation - Blocked",
+    "causes": [
+      "DPF blocked",
+      "Regen not possible"
+    ],
+    "severity": 4
+  },
+  "P0700": {
+    "system": "EGS",
+    "description": "Transmission Control System",
+    "causes": [
+      "TCM fault",
+      "General transmission error"
+    ],
+    "severity": 3
+  },
+  "P0705": {
+    "system": "EGS",
+    "description": "Transmission Range Sensor PRNDL",
+    "causes": [
+      "Range sensor faulty",
+      "Shift linkage misadjusted"
+    ],
+    "severity": 3
+  },
+  "P0710": {
+    "system": "EGS",
+    "description": "TF Sensor Circuit",
+    "causes": [
+      "TF sensor faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0711": {
+    "system": "EGS",
+    "description": "TF Sensor Range/Performance",
+    "causes": [
+      "Sensor drift",
+      "Transmission overheating"
+    ],
+    "severity": 2
+  },
+  "P0715": {
+    "system": "EGS",
+    "description": "Input Speed Sensor Circuit",
+    "causes": [
+      "Input speed sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0717": {
+    "system": "EGS",
+    "description": "Input Speed Sensor No Signal",
+    "causes": [
+      "Sensor dead",
+      "Wiring open"
+    ],
+    "severity": 4
+  },
+  "P0720": {
+    "system": "EGS",
+    "description": "Output Speed Sensor Circuit",
+    "causes": [
+      "Output speed sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0725": {
+    "system": "EGS",
+    "description": "Engine Speed Input Circuit",
+    "causes": [
+      "Engine RPM signal missing",
+      "CAN bus fault"
+    ],
+    "severity": 3
+  },
+  "P0730": {
+    "system": "EGS",
+    "description": "Incorrect Gear Ratio",
+    "causes": [
+      "Transmission slipping",
+      "Clutch worn",
+      "Torque converter failed"
+    ],
+    "severity": 4
+  },
+  "P0731": {
+    "system": "EGS",
+    "description": "Gear 1 Incorrect Ratio",
+    "causes": [
+      "1st gear clutch worn",
+      "Low fluid",
+      "Valve body"
+    ],
+    "severity": 4
+  },
+  "P0732": {
+    "system": "EGS",
+    "description": "Gear 2 Incorrect Ratio",
+    "causes": [
+      "2nd gear clutch worn"
+    ],
+    "severity": 4
+  },
+  "P0733": {
+    "system": "EGS",
+    "description": "Gear 3 Incorrect Ratio",
+    "causes": [
+      "3rd gear clutch worn"
+    ],
+    "severity": 4
+  },
+  "P0734": {
+    "system": "EGS",
+    "description": "Gear 4 Incorrect Ratio",
+    "causes": [
+      "4th gear clutch worn"
+    ],
+    "severity": 4
+  },
+  "P0735": {
+    "system": "EGS",
+    "description": "Gear 5 Incorrect Ratio",
+    "causes": [
+      "5th gear clutch worn"
+    ],
+    "severity": 4
+  },
+  "P0736": {
+    "system": "EGS",
+    "description": "Reverse Incorrect Ratio",
+    "causes": [
+      "Reverse clutch worn"
+    ],
+    "severity": 4
+  },
+  "P0740": {
+    "system": "EGS",
+    "description": "Torque Converter Clutch Circuit",
+    "causes": [
+      "TCC solenoid faulty",
+      "TCC stuck",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0741": {
+    "system": "EGS",
+    "description": "TCC Performance Stuck Off",
+    "causes": [
+      "TCC solenoid stuck",
+      "Converter failed"
+    ],
+    "severity": 3
+  },
+  "P0742": {
+    "system": "EGS",
+    "description": "TCC Stuck On",
+    "causes": [
+      "Solenoid stuck on",
+      "Valve body"
+    ],
+    "severity": 3
+  },
+  "P0745": {
+    "system": "EGS",
+    "description": "Pressure Control Solenoid A",
+    "causes": [
+      "PCS A faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0750": {
+    "system": "EGS",
+    "description": "Shift Solenoid A",
+    "causes": [
+      "Solenoid A faulty"
+    ],
+    "severity": 3
+  },
+  "P0755": {
+    "system": "EGS",
+    "description": "Shift Solenoid B",
+    "causes": [
+      "Solenoid B faulty"
+    ],
+    "severity": 3
+  },
+  "P0780": {
+    "system": "EGS",
+    "description": "Shift Error",
+    "causes": [
+      "Internal transmission fault",
+      "Valve body",
+      "Clutch pack wear"
+    ],
+    "severity": 4
+  },
+  "P0785": {
+    "system": "EGS",
+    "description": "Shift/Timing Solenoid",
+    "causes": [
+      "Timing solenoid faulty"
+    ],
+    "severity": 3
+  },
+  "P0791": {
+    "system": "EGS",
+    "description": "Intermediate Shaft Speed Sensor",
+    "causes": [
+      "ISS sensor faulty"
+    ],
+    "severity": 3
+  },
+  "P0795": {
+    "system": "EGS",
+    "description": "Pressure Control Solenoid C",
+    "causes": [
+      "PCS C faulty"
+    ],
+    "severity": 3
+  },
+  "P0800": {
+    "system": "EGS",
+    "description": "Transfer Case Control System",
+    "causes": [
+      "Transfer case module",
+      "Actuator"
+    ],
+    "severity": 3
+  },
+  "P0811": {
+    "system": "EGS",
+    "description": "Excessive Clutch Slippage",
+    "causes": [
+      "Clutch worn",
+      "Clutch actuator"
+    ],
+    "severity": 4
+  },
+  "P0820": {
+    "system": "EGS",
+    "description": "Gear Lever XY Position Sensor",
+    "causes": [
+      "Shifter sensor faulty"
+    ],
+    "severity": 2
+  },
+  "P0826": {
+    "system": "EGS",
+    "description": "Up/Down Shift Switch Circuit",
+    "causes": [
+      "Steering wheel paddles"
+    ],
+    "severity": 1
+  },
+  "P0840": {
+    "system": "EGS",
+    "description": "TF Pressure Sensor A",
+    "causes": [
+      "Pressure sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0841": {
+    "system": "EGS",
+    "description": "TF Pressure Sensor A Range",
+    "causes": [
+      "Sensor drift",
+      "Valve body"
+    ],
+    "severity": 3
+  },
+  "P0845": {
+    "system": "EGS",
+    "description": "TF Pressure Sensor B",
+    "causes": [
+      "Pressure sensor B faulty"
+    ],
+    "severity": 3
+  },
+  "P0850": {
+    "system": "EGS",
+    "description": "Park/Neutral Switch",
+    "causes": [
+      "P/N switch faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0880": {
+    "system": "EGS",
+    "description": "TCM Power Input Signal",
+    "causes": [
+      "TCM power missing",
+      "Fuse",
+      "Relay"
+    ],
+    "severity": 4
+  },
+  "P0882": {
+    "system": "EGS",
+    "description": "TCM Power Input Low",
+    "causes": [
+      "Low voltage to TCM"
+    ],
+    "severity": 3
+  },
+  "P0893": {
+    "system": "EGS",
+    "description": "Multiple Gears Engaged",
+    "causes": [
+      "Valve body stuck",
+      "Solenoid failed",
+      "Internal mechanical"
+    ],
+    "severity": 5
+  },
+  "P0894": {
+    "system": "EGS",
+    "description": "Transmission Component Slipping",
+    "causes": [
+      "Clutch pack worn",
+      "Low fluid",
+      "Torque converter"
+    ],
+    "severity": 4
+  },
+  "P0895": {
+    "system": "EGS",
+    "description": "Shift Time Too Short",
+    "causes": [
+      "Valve body hydraulic",
+      "Solenoid"
+    ],
+    "severity": 3
+  },
+  "P0896": {
+    "system": "EGS",
+    "description": "Shift Time Too Long",
+    "causes": [
+      "Clutch wear",
+      "Low pressure",
+      "Valve body wear"
+    ],
+    "severity": 3
+  },
+  "P0897": {
+    "system": "EGS",
+    "description": "Transmission Fluid Deteriorated",
+    "causes": [
+      "Fluid overdue for change",
+      "Overheating"
+    ],
+    "severity": 2
+  },
+  "C0001": {
+    "system": "DSC",
+    "description": "ABS Pump Motor Circuit",
+    "causes": [
+      "Pump motor faulty",
+      "Relay",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0010": {
+    "system": "DSC",
+    "description": "LF Wheel Speed Sensor Circuit",
+    "causes": [
+      "WSS LF faulty",
+      "Tone ring damaged",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0012": {
+    "system": "DSC",
+    "description": "LF Wheel Speed Sensor Low",
+    "causes": [
+      "Short to ground"
+    ],
+    "severity": 2
+  },
+  "C0014": {
+    "system": "DSC",
+    "description": "LF Wheel Speed Sensor Intermittent",
+    "causes": [
+      "Intermittent signal",
+      "Bearing play",
+      "Wiring chafing"
+    ],
+    "severity": 3
+  },
+  "C0015": {
+    "system": "DSC",
+    "description": "RF Wheel Speed Sensor Circuit",
+    "causes": [
+      "WSS RF faulty"
+    ],
+    "severity": 3
+  },
+  "C0020": {
+    "system": "DSC",
+    "description": "LR Wheel Speed Sensor Circuit",
+    "causes": [
+      "WSS LR faulty"
+    ],
+    "severity": 3
+  },
+  "C0025": {
+    "system": "DSC",
+    "description": "RR Wheel Speed Sensor Circuit",
+    "causes": [
+      "WSS RR faulty"
+    ],
+    "severity": 3
+  },
+  "C0030": {
+    "system": "DSC",
+    "description": "Steering Angle Sensor Circuit",
+    "causes": [
+      "SAS faulty",
+      "Steering column",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0031": {
+    "system": "DSC",
+    "description": "Steering Angle Sensor Range",
+    "causes": [
+      "Sensor not calibrated",
+      "Sensor drift"
+    ],
+    "severity": 3
+  },
+  "C0035": {
+    "system": "DSC",
+    "description": "Steering Angle Not Plausible",
+    "causes": [
+      "Sensor uncalibrated",
+      "Column replaced"
+    ],
+    "severity": 3
+  },
+  "C0040": {
+    "system": "DSC",
+    "description": "Yaw Rate Sensor Circuit",
+    "causes": [
+      "Yaw sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0045": {
+    "system": "DSC",
+    "description": "Lateral Acceleration Sensor",
+    "causes": [
+      "Accel sensor faulty"
+    ],
+    "severity": 3
+  },
+  "C0046": {
+    "system": "DSC",
+    "description": "Lateral Accel Sensor Range",
+    "causes": [
+      "Sensor drift"
+    ],
+    "severity": 3
+  },
+  "C0050": {
+    "system": "DSC",
+    "description": "Longitudinal Acceleration Sensor",
+    "causes": [
+      "Long accel sensor faulty"
+    ],
+    "severity": 3
+  },
+  "C0055": {
+    "system": "DSC",
+    "description": "Brake Pressure Sensor Circuit",
+    "causes": [
+      "Pressure sensor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0060": {
+    "system": "DSC",
+    "description": "ABS Valve Solenoid Circuit",
+    "causes": [
+      "ABS solenoid faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0061": {
+    "system": "DSC",
+    "description": "ABS Valve LF Inlet",
+    "causes": [
+      "LF inlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0062": {
+    "system": "DSC",
+    "description": "ABS Valve LF Outlet",
+    "causes": [
+      "LF outlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0063": {
+    "system": "DSC",
+    "description": "ABS Valve RF Inlet",
+    "causes": [
+      "RF inlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0064": {
+    "system": "DSC",
+    "description": "ABS Valve RF Outlet",
+    "causes": [
+      "RF outlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0065": {
+    "system": "DSC",
+    "description": "ABS Valve LR Inlet",
+    "causes": [
+      "LR inlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0066": {
+    "system": "DSC",
+    "description": "ABS Valve LR Outlet",
+    "causes": [
+      "LR outlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0067": {
+    "system": "DSC",
+    "description": "ABS Valve RR Inlet",
+    "causes": [
+      "RR inlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0068": {
+    "system": "DSC",
+    "description": "ABS Valve RR Outlet",
+    "causes": [
+      "RR outlet valve faulty"
+    ],
+    "severity": 3
+  },
+  "C0100": {
+    "system": "DSC",
+    "description": "DSC Control Module",
+    "causes": [
+      "DSC module faulty",
+      "Internal error"
+    ],
+    "severity": 4
+  },
+  "C0101": {
+    "system": "DSC",
+    "description": "DSC Internal Fault",
+    "causes": [
+      "Module internal failure"
+    ],
+    "severity": 5
+  },
+  "C0102": {
+    "system": "DSC",
+    "description": "DSC Pump Motor Relay",
+    "causes": [
+      "Pump relay faulty"
+    ],
+    "severity": 3
+  },
+  "C0103": {
+    "system": "DSC",
+    "description": "DSC Power Supply",
+    "causes": [
+      "Power supply to DSC fault"
+    ],
+    "severity": 3
+  },
+  "C0105": {
+    "system": "DSC",
+    "description": "DSC System Voltage Low",
+    "causes": [
+      "Low battery",
+      "Charging fault"
+    ],
+    "severity": 3
+  },
+  "C0120": {
+    "system": "DSC",
+    "description": "Brake Booster Vacuum System",
+    "causes": [
+      "Vacuum pump faulty",
+      "Vacuum leak",
+      "Brake booster fault"
+    ],
+    "severity": 3
+  },
+  "C0122": {
+    "system": "DSC",
+    "description": "Brake Booster Vacuum Pump Circuit",
+    "causes": [
+      "Vacuum pump motor faulty"
+    ],
+    "severity": 3
+  },
+  "C0140": {
+    "system": "DSC",
+    "description": "EPB Switch Circuit",
+    "causes": [
+      "EPB switch faulty"
+    ],
+    "severity": 2
+  },
+  "C0142": {
+    "system": "DSC",
+    "description": "EPB Motor Circuit",
+    "causes": [
+      "EPB motor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0143": {
+    "system": "DSC",
+    "description": "EPB Motor Current",
+    "causes": [
+      "Motor seized",
+      "High current"
+    ],
+    "severity": 3
+  },
+  "C0144": {
+    "system": "DSC",
+    "description": "EPB Motor Stuck",
+    "causes": [
+      "Motor stuck",
+      "Caliper seized"
+    ],
+    "severity": 4
+  },
+  "C0145": {
+    "system": "DSC",
+    "description": "EPB System",
+    "causes": [
+      "EPB module faulty",
+      "Comm fault"
+    ],
+    "severity": 3
+  },
+  "C0150": {
+    "system": "DSC",
+    "description": "DSC Malfunction",
+    "causes": [
+      "DSC module fault",
+      "Sensor fault",
+      "CAN bus"
+    ],
+    "severity": 3
+  },
+  "C0170": {
+    "system": "DSC",
+    "description": "ACC Sensor Blocked",
+    "causes": [
+      "ACC sensor blocked",
+      "Radar misaligned"
+    ],
+    "severity": 2
+  },
+  "C0171": {
+    "system": "DSC",
+    "description": "ACC Sensor Misaligned",
+    "causes": [
+      "ACC radar misalignment"
+    ],
+    "severity": 2
+  },
+  "C0180": {
+    "system": "DSC",
+    "description": "TPMS Malfunction",
+    "causes": [
+      "TPMS sensor faulty",
+      "RDC module fault",
+      "Sensor battery"
+    ],
+    "severity": 2
+  },
+  "C0181": {
+    "system": "DSC",
+    "description": "TPMS Sensor LF",
+    "causes": [
+      "LF sensor battery dead",
+      "Sensor faulty"
+    ],
+    "severity": 2
+  },
+  "C0182": {
+    "system": "DSC",
+    "description": "TPMS Sensor RF",
+    "causes": [
+      "RF sensor battery"
+    ],
+    "severity": 2
+  },
+  "C0183": {
+    "system": "DSC",
+    "description": "TPMS Sensor LR",
+    "causes": [
+      "LR sensor battery"
+    ],
+    "severity": 2
+  },
+  "C0184": {
+    "system": "DSC",
+    "description": "TPMS Sensor RR",
+    "causes": [
+      "RR sensor battery"
+    ],
+    "severity": 2
+  },
+  "C0185": {
+    "system": "DSC",
+    "description": "TPMS Receiver Module",
+    "causes": [
+      "RDC module faulty"
+    ],
+    "severity": 2
+  },
+  "C0260": {
+    "system": "DSC",
+    "description": "Brake Pad Sensor Circuit",
+    "causes": [
+      "Wear sensor faulty",
+      "Wiring"
+    ],
+    "severity": 1
+  },
+  "C0261": {
+    "system": "DSC",
+    "description": "Brake Pad Worn",
+    "causes": [
+      "Brake pads need replacement"
+    ],
+    "severity": 1
+  },
+  "C0270": {
+    "system": "DSC",
+    "description": "Brake Fluid Level Low",
+    "causes": [
+      "Brake fluid low",
+      "Worn pads",
+      "Leak"
+    ],
+    "severity": 4
+  },
+  "C0200": {
+    "system": "EPS",
+    "description": "EPS Motor Circuit",
+    "causes": [
+      "EPS motor faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0201": {
+    "system": "EPS",
+    "description": "EPS Motor Overcurrent",
+    "causes": [
+      "Motor seized",
+      "Internal short"
+    ],
+    "severity": 3
+  },
+  "C0203": {
+    "system": "EPS",
+    "description": "EPS Temp Too High",
+    "causes": [
+      "EPS overheating",
+      "Repeated steering"
+    ],
+    "severity": 3
+  },
+  "C0204": {
+    "system": "EPS",
+    "description": "EPS Torque Sensor Circuit",
+    "causes": [
+      "Steering torque sensor faulty"
+    ],
+    "severity": 3
+  },
+  "C0205": {
+    "system": "EPS",
+    "description": "EPS Torque Sensor Range",
+    "causes": [
+      "Sensor drift"
+    ],
+    "severity": 3
+  },
+  "C0208": {
+    "system": "EPS",
+    "description": "EPS Position Sensor Circuit",
+    "causes": [
+      "Position sensor faulty"
+    ],
+    "severity": 3
+  },
+  "C0210": {
+    "system": "EPS",
+    "description": "EPS Steering Angle Not Plausible",
+    "causes": [
+      "Angle sensor misaligned"
+    ],
+    "severity": 3
+  },
+  "C0211": {
+    "system": "EPS",
+    "description": "EPS CAN Bus Comm",
+    "causes": [
+      "CAN bus to EPS failed"
+    ],
+    "severity": 3
+  },
+  "C0212": {
+    "system": "EPS",
+    "description": "EPS Internal Fault",
+    "causes": [
+      "EPS module defective"
+    ],
+    "severity": 5
+  },
+  "C0220": {
+    "system": "EHC",
+    "description": "Air Suspension Compressor Circuit",
+    "causes": [
+      "Compressor motor faulty",
+      "Relay",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0221": {
+    "system": "EHC",
+    "description": "Air Suspension Compressor Overheat",
+    "causes": [
+      "Compressor run too long",
+      "Leak"
+    ],
+    "severity": 3
+  },
+  "C0224": {
+    "system": "EHC",
+    "description": "Air Suspension Pressure Too Low",
+    "causes": [
+      "System leak",
+      "Compressor weak"
+    ],
+    "severity": 3
+  },
+  "C0225": {
+    "system": "EHC",
+    "description": "Air Suspension Pressure Too High",
+    "causes": [
+      "Pressure sensor faulty",
+      "Regulator stuck"
+    ],
+    "severity": 3
+  },
+  "C0230": {
+    "system": "EHC",
+    "description": "Air Spring Valve LF",
+    "causes": [
+      "Valve LF faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "C0231": {
+    "system": "EHC",
+    "description": "Air Spring Valve RF",
+    "causes": [
+      "Valve RF faulty"
+    ],
+    "severity": 3
+  },
+  "C0232": {
+    "system": "EHC",
+    "description": "Air Spring Valve LR",
+    "causes": [
+      "Valve LR faulty"
+    ],
+    "severity": 3
+  },
+  "C0233": {
+    "system": "EHC",
+    "description": "Air Spring Valve RR",
+    "causes": [
+      "Valve RR faulty"
+    ],
+    "severity": 3
+  },
+  "C0234": {
+    "system": "EHC",
+    "description": "Height Sensor LF",
+    "causes": [
+      "Height sensor LF faulty"
+    ],
+    "severity": 3
+  },
+  "C0235": {
+    "system": "EHC",
+    "description": "Height Sensor RF",
+    "causes": [
+      "Height sensor RF faulty"
+    ],
+    "severity": 3
+  },
+  "C0236": {
+    "system": "EHC",
+    "description": "Height Sensor LR",
+    "causes": [
+      "Height sensor LR faulty"
+    ],
+    "severity": 3
+  },
+  "C0237": {
+    "system": "EHC",
+    "description": "Height Sensor RR",
+    "causes": [
+      "Height sensor RR faulty"
+    ],
+    "severity": 3
+  },
+  "C0238": {
+    "system": "EHC",
+    "description": "Vehicle Level Control Fault",
+    "causes": [
+      "Vehicle not leveling",
+      "Leak"
+    ],
+    "severity": 3
+  },
+  "C0240": {
+    "system": "EHC",
+    "description": "Vehicle Level Too Low",
+    "causes": [
+      "System leak",
+      "On bump stops"
+    ],
+    "severity": 3
+  },
+  "C0245": {
+    "system": "EHC",
+    "description": "Air Suspension CAN Bus",
+    "causes": [
+      "CAN bus fault to EHC"
+    ],
+    "severity": 3
+  },
+  "C0246": {
+    "system": "EHC",
+    "description": "Air Suspension Module Internal",
+    "causes": [
+      "EHC module internal fault"
+    ],
+    "severity": 4
+  },
+  "B1000": {
+    "system": "CAS",
+    "description": "ELV Steering Lock Circuit",
+    "causes": [
+      "ELV motor faulty",
+      "ELV module",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "B1001": {
+    "system": "CAS",
+    "description": "ELV Not Unlocked",
+    "causes": [
+      "ELV stuck",
+      "Low battery",
+      "Module fault"
+    ],
+    "severity": 5
+  },
+  "B1003": {
+    "system": "CAS",
+    "description": "ELV Motor Overcurrent",
+    "causes": [
+      "ELV motor seized",
+      "Mechanical jamming"
+    ],
+    "severity": 4
+  },
+  "B1010": {
+    "system": "CAS",
+    "description": "Key Identification Circuit",
+    "causes": [
+      "Key reader faulty",
+      "Key damaged",
+      "Immobilizer antenna"
+    ],
+    "severity": 3
+  },
+  "B1011": {
+    "system": "CAS",
+    "description": "Key Not Recognized",
+    "causes": [
+      "Key not coded",
+      "Key battery dead",
+      "Key damaged"
+    ],
+    "severity": 3
+  },
+  "B1015": {
+    "system": "CAS",
+    "description": "Immobilizer System Fault",
+    "causes": [
+      "DME/CAS miscommunication",
+      "Module fault"
+    ],
+    "severity": 4
+  },
+  "B1016": {
+    "system": "CAS",
+    "description": "CAS Module Internal Fault",
+    "causes": [
+      "CAS module defective"
+    ],
+    "severity": 5
+  },
+  "B1020": {
+    "system": "CAS",
+    "description": "Starter Circuit",
+    "causes": [
+      "Starter relay",
+      "CAS starter output"
+    ],
+    "severity": 3
+  },
+  "B1030": {
+    "system": "FRM",
+    "description": "Footwell Module Internal Fault",
+    "causes": [
+      "FRM defective",
+      "Overvoltage damage"
+    ],
+    "severity": 4
+  },
+  "B1033": {
+    "system": "FRM",
+    "description": "FRM EEPROM Error",
+    "causes": [
+      "FRM flash corrupted",
+      "Incorrect coding"
+    ],
+    "severity": 4
+  },
+  "B1040": {
+    "system": "FRM",
+    "description": "Low Beam Headlight Left",
+    "causes": [
+      "Bulb/LED faulty",
+      "Wiring",
+      "FRM driver"
+    ],
+    "severity": 3
+  },
+  "B1041": {
+    "system": "FRM",
+    "description": "Low Beam Headlight Right",
+    "causes": [
+      "Bulb/LED faulty",
+      "Wiring",
+      "FRM driver"
+    ],
+    "severity": 3
+  },
+  "B1042": {
+    "system": "FRM",
+    "description": "High Beam Left",
+    "causes": [
+      "Bulb/LED faulty"
+    ],
+    "severity": 2
+  },
+  "B1043": {
+    "system": "FRM",
+    "description": "High Beam Right",
+    "causes": [
+      "Bulb/LED faulty"
+    ],
+    "severity": 2
+  },
+  "B1046": {
+    "system": "FRM",
+    "description": "Turn Signal Left Front",
+    "causes": [
+      "Bulb/LED faulty"
+    ],
+    "severity": 2
+  },
+  "B1047": {
+    "system": "FRM",
+    "description": "Turn Signal Right Front",
+    "causes": [
+      "Bulb/LED faulty"
+    ],
+    "severity": 2
+  },
+  "B1048": {
+    "system": "FRM",
+    "description": "Tail Light Left",
+    "causes": [
+      "Tail light faulty"
+    ],
+    "severity": 2
+  },
+  "B1049": {
+    "system": "FRM",
+    "description": "Tail Light Right",
+    "causes": [
+      "Tail light faulty"
+    ],
+    "severity": 2
+  },
+  "B104A": {
+    "system": "FRM",
+    "description": "Brake Light Left",
+    "causes": [
+      "Bulb/LED faulty"
+    ],
+    "severity": 3
+  },
+  "B104B": {
+    "system": "FRM",
+    "description": "Brake Light Right",
+    "causes": [
+      "Bulb/LED faulty"
+    ],
+    "severity": 3
+  },
+  "B1060": {
+    "system": "FRM",
+    "description": "Wiper Motor Circuit",
+    "causes": [
+      "Wiper motor faulty",
+      "Wiring",
+      "Relay"
+    ],
+    "severity": 3
+  },
+  "B1063": {
+    "system": "FRM",
+    "description": "Wash Pump Circuit",
+    "causes": [
+      "Wash pump motor faulty"
+    ],
+    "severity": 2
+  },
+  "B1065": {
+    "system": "FRM",
+    "description": "Rain Light Sensor Circuit",
+    "causes": [
+      "Rain sensor faulty"
+    ],
+    "severity": 2
+  },
+  "B1070": {
+    "system": "FRM",
+    "description": "Door Lock LF",
+    "causes": [
+      "Door lock actuator faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "B1071": {
+    "system": "FRM",
+    "description": "Door Lock RF",
+    "causes": [
+      "Door lock actuator faulty"
+    ],
+    "severity": 2
+  },
+  "B1072": {
+    "system": "FRM",
+    "description": "Door Lock LR",
+    "causes": [
+      "Lock actuator LR faulty"
+    ],
+    "severity": 2
+  },
+  "B1073": {
+    "system": "FRM",
+    "description": "Door Lock RR",
+    "causes": [
+      "Lock actuator RR faulty"
+    ],
+    "severity": 2
+  },
+  "B1074": {
+    "system": "FRM",
+    "description": "Trunk Lock",
+    "causes": [
+      "Trunk actuator faulty"
+    ],
+    "severity": 2
+  },
+  "B1076": {
+    "system": "FRM",
+    "description": "Central Locking System",
+    "causes": [
+      "Central locking module fault",
+      "Pump faulty"
+    ],
+    "severity": 3
+  },
+  "B1080": {
+    "system": "FRM",
+    "description": "Window Regulator LF",
+    "causes": [
+      "Window motor faulty",
+      "Wiring",
+      "Regulator jammed"
+    ],
+    "severity": 2
+  },
+  "B1081": {
+    "system": "FRM",
+    "description": "Window Regulator RF",
+    "causes": [
+      "Window motor RF faulty"
+    ],
+    "severity": 2
+  },
+  "B1082": {
+    "system": "FRM",
+    "description": "Window Regulator LR",
+    "causes": [
+      "Window motor LR faulty"
+    ],
+    "severity": 2
+  },
+  "B1083": {
+    "system": "FRM",
+    "description": "Window Regulator RR",
+    "causes": [
+      "Window motor RR faulty"
+    ],
+    "severity": 2
+  },
+  "B1090": {
+    "system": "FRM",
+    "description": "Sunroof Motor Circuit",
+    "causes": [
+      "Sunroof motor faulty",
+      "Sunroof jammed"
+    ],
+    "severity": 2
+  },
+  "B1100": {
+    "system": "KOMBI",
+    "description": "Instrument Cluster Internal Fault",
+    "causes": [
+      "KOMBI defective",
+      "Display failure"
+    ],
+    "severity": 4
+  },
+  "B1101": {
+    "system": "KOMBI",
+    "description": "IC Communication Fault",
+    "causes": [
+      "K-CAN bus fault"
+    ],
+    "severity": 3
+  },
+  "B1102": {
+    "system": "KOMBI",
+    "description": "IC EEPROM Error",
+    "causes": [
+      "Cluster data corrupted"
+    ],
+    "severity": 4
+  },
+  "B1106": {
+    "system": "KOMBI",
+    "description": "IC Odometer Error",
+    "causes": [
+      "Odometer data corrupted"
+    ],
+    "severity": 3
+  },
+  "B1107": {
+    "system": "KOMBI",
+    "description": "IC VIN Mismatch",
+    "causes": [
+      "VIN not programmed or wrong"
+    ],
+    "severity": 3
+  },
+  "B1110": {
+    "system": "KOMBI",
+    "description": "Fuel Gauge Circuit",
+    "causes": [
+      "Fuel level sensor faulty",
+      "Gauge"
+    ],
+    "severity": 2
+  },
+  "B1112": {
+    "system": "KOMBI",
+    "description": "Speedometer Circuit",
+    "causes": [
+      "Speedometer motor",
+      "VSS signal"
+    ],
+    "severity": 2
+  },
+  "B1113": {
+    "system": "KOMBI",
+    "description": "Tachometer Circuit",
+    "causes": [
+      "RPM signal",
+      "Gauge motor"
+    ],
+    "severity": 2
+  },
+  "B1121": {
+    "system": "KOMBI",
+    "description": "Service Due",
+    "causes": [
+      "Oil change needed",
+      "Brake fluid needed"
+    ],
+    "severity": 1
+  },
+  "B1130": {
+    "system": "SRS",
+    "description": "Airbag System Fault",
+    "causes": [
+      "Airbag module fault",
+      "Wiring",
+      "Clock spring",
+      "SRS module"
+    ],
+    "severity": 5
+  },
+  "B1131": {
+    "system": "SRS",
+    "description": "Driver Airbag Circuit",
+    "causes": [
+      "Driver airbag faulty",
+      "Clock spring",
+      "Wiring"
+    ],
+    "severity": 5
+  },
+  "B1132": {
+    "system": "SRS",
+    "description": "Passenger Airbag Circuit",
+    "causes": [
+      "Pass airbag faulty",
+      "Wiring",
+      "Seat mat"
+    ],
+    "severity": 5
+  },
+  "B1133": {
+    "system": "SRS",
+    "description": "Side Airbag LF",
+    "causes": [
+      "Side airbag LF faulty"
+    ],
+    "severity": 5
+  },
+  "B1134": {
+    "system": "SRS",
+    "description": "Side Airbag RF",
+    "causes": [
+      "Side airbag RF faulty"
+    ],
+    "severity": 5
+  },
+  "B1135": {
+    "system": "SRS",
+    "description": "Curtain Airbag Left",
+    "causes": [
+      "Head airbag L faulty"
+    ],
+    "severity": 5
+  },
+  "B1136": {
+    "system": "SRS",
+    "description": "Curtain Airbag Right",
+    "causes": [
+      "Head airbag R faulty"
+    ],
+    "severity": 5
+  },
+  "B1138": {
+    "system": "SRS",
+    "description": "Pretensioner Driver",
+    "causes": [
+      "Pretensioner faulty",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "B1139": {
+    "system": "SRS",
+    "description": "Pretensioner Passenger",
+    "causes": [
+      "Pretensioner faulty"
+    ],
+    "severity": 4
+  },
+  "B113C": {
+    "system": "SRS",
+    "description": "Buckle Switch Driver",
+    "causes": [
+      "Buckle switch faulty"
+    ],
+    "severity": 2
+  },
+  "B113D": {
+    "system": "SRS",
+    "description": "Buckle Switch Passenger",
+    "causes": [
+      "Buckle switch faulty"
+    ],
+    "severity": 2
+  },
+  "B1140": {
+    "system": "SRS",
+    "description": "Crash Sensor Circuit",
+    "causes": [
+      "Crash sensor faulty"
+    ],
+    "severity": 4
+  },
+  "B1141": {
+    "system": "SRS",
+    "description": "Crash Sensor LF",
+    "causes": [
+      "Sensor LF faulty"
+    ],
+    "severity": 4
+  },
+  "B1142": {
+    "system": "SRS",
+    "description": "Crash Sensor RF",
+    "causes": [
+      "Sensor RF faulty"
+    ],
+    "severity": 4
+  },
+  "B1143": {
+    "system": "SRS",
+    "description": "Crash Sensor Left Side",
+    "causes": [
+      "Side pressure L faulty"
+    ],
+    "severity": 4
+  },
+  "B1144": {
+    "system": "SRS",
+    "description": "Crash Sensor Right Side",
+    "causes": [
+      "Side pressure R faulty"
+    ],
+    "severity": 4
+  },
+  "B1150": {
+    "system": "SRS",
+    "description": "Passenger Occupant Detection",
+    "causes": [
+      "Seat occupancy mat faulty",
+      "OCM module"
+    ],
+    "severity": 4
+  },
+  "B1154": {
+    "system": "SRS",
+    "description": "SRS Module Internal Fault",
+    "causes": [
+      "SRS defective",
+      "Power supply"
+    ],
+    "severity": 5
+  },
+  "B1155": {
+    "system": "SRS",
+    "description": "SRS Communication Fault",
+    "causes": [
+      "CAN bus fault",
+      "No comm"
+    ],
+    "severity": 4
+  },
+  "B1170": {
+    "system": "IHKA",
+    "description": "IHKA Internal Fault",
+    "causes": [
+      "IHKA module faulty",
+      "Power supply"
+    ],
+    "severity": 3
+  },
+  "B1173": {
+    "system": "IHKA",
+    "description": "Temp Door Actuator",
+    "causes": [
+      "Temp flap actuator faulty",
+      "Flap jammed"
+    ],
+    "severity": 2
+  },
+  "B1180": {
+    "system": "IHKA",
+    "description": "Blower Motor Circuit",
+    "causes": [
+      "Blower motor faulty",
+      "Resistor",
+      "IHKA"
+    ],
+    "severity": 3
+  },
+  "B1183": {
+    "system": "IHKA",
+    "description": "Evaporator Temp Sensor",
+    "causes": [
+      "Evap temp sensor faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "B1184": {
+    "system": "IHKA",
+    "description": "Interior Temp Sensor",
+    "causes": [
+      "Interior temp sensor faulty"
+    ],
+    "severity": 2
+  },
+  "B1185": {
+    "system": "IHKA",
+    "description": "Outside Temp Sensor",
+    "causes": [
+      "Ambient temp sensor faulty"
+    ],
+    "severity": 1
+  },
+  "B1189": {
+    "system": "IHKA",
+    "description": "Refrigerant Pressure Sensor",
+    "causes": [
+      "AC pressure sensor faulty"
+    ],
+    "severity": 2
+  },
+  "B1190": {
+    "system": "IHKA",
+    "description": "Compressor Control Circuit",
+    "causes": [
+      "AC compressor clutch",
+      "AC solenoid",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "B1192": {
+    "system": "IHKA",
+    "description": "Heater Valve Circuit",
+    "causes": [
+      "Heater valve faulty",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "B1194": {
+    "system": "IHKA",
+    "description": "Refrigerant Low",
+    "causes": [
+      "Low refrigerant",
+      "AC system leak"
+    ],
+    "severity": 2
+  },
+  "U0001": {
+    "system": "CAN",
+    "description": "High Speed CAN Bus",
+    "causes": [
+      "CAN bus fault",
+      "Transceiver faulty",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "U0002": {
+    "system": "CAN",
+    "description": "HS CAN Bus Low",
+    "causes": [
+      "CAN Low wire open/short",
+      "Termination resistor"
+    ],
+    "severity": 3
+  },
+  "U0003": {
+    "system": "CAN",
+    "description": "HS CAN Bus High",
+    "causes": [
+      "CAN High wire open/short",
+      "Termination resistor"
+    ],
+    "severity": 3
+  },
+  "U0004": {
+    "system": "CAN",
+    "description": "HS CAN Bus Off",
+    "causes": [
+      "CAN controller off",
+      "Bus fault"
+    ],
+    "severity": 4
+  },
+  "U0010": {
+    "system": "CAN",
+    "description": "MS CAN Bus",
+    "causes": [
+      "MS CAN fault",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "U0011": {
+    "system": "CAN",
+    "description": "K-CAN Bus",
+    "causes": [
+      "K-CAN fault",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "U0020": {
+    "system": "CAN",
+    "description": "PT-CAN Bus Fault",
+    "causes": [
+      "Powertrain CAN fault"
+    ],
+    "severity": 3
+  },
+  "U0021": {
+    "system": "CAN",
+    "description": "F-CAN Bus Fault",
+    "causes": [
+      "Chassis CAN fault"
+    ],
+    "severity": 3
+  },
+  "U0022": {
+    "system": "CAN",
+    "description": "K-CAN Bus Fault",
+    "causes": [
+      "Body CAN fault"
+    ],
+    "severity": 3
+  },
+  "U0100": {
+    "system": "CAN",
+    "description": "Lost Comm with ECM",
+    "causes": [
+      "Engine module not responding",
+      "CAN bus fault"
+    ],
+    "severity": 4
+  },
+  "U0101": {
+    "system": "CAN",
+    "description": "Lost Comm with TCM",
+    "causes": [
+      "Transmission module not responding",
+      "CAN fault"
+    ],
+    "severity": 4
+  },
+  "U0121": {
+    "system": "CAN",
+    "description": "Lost Comm with ABS/DSC",
+    "causes": [
+      "DSC module not responding",
+      "CAN fault"
+    ],
+    "severity": 4
+  },
+  "U0126": {
+    "system": "CAN",
+    "description": "Lost Comm with SAS",
+    "causes": [
+      "Steering angle sensor lost"
+    ],
+    "severity": 3
+  },
+  "U0131": {
+    "system": "CAN",
+    "description": "Lost Comm with EPS",
+    "causes": [
+      "EPS module not responding"
+    ],
+    "severity": 3
+  },
+  "U0140": {
+    "system": "CAN",
+    "description": "Lost Comm with Body Module",
+    "causes": [
+      "Body module lost comm"
+    ],
+    "severity": 3
+  },
+  "U0141": {
+    "system": "CAN",
+    "description": "Lost Comm with FRM/BCM",
+    "causes": [
+      "Footwell module lost"
+    ],
+    "severity": 3
+  },
+  "U0146": {
+    "system": "CAN",
+    "description": "Lost Comm with Gateway",
+    "causes": [
+      "Gateway module lost"
+    ],
+    "severity": 4
+  },
+  "U0151": {
+    "system": "CAN",
+    "description": "Lost Comm with SRS",
+    "causes": [
+      "Airbag module lost"
+    ],
+    "severity": 4
+  },
+  "U0155": {
+    "system": "CAN",
+    "description": "Lost Comm with IC/KOMBI",
+    "causes": [
+      "Instrument cluster lost"
+    ],
+    "severity": 3
+  },
+  "U0160": {
+    "system": "CAN",
+    "description": "Lost Comm with EIS/CAS",
+    "causes": [
+      "Car access module lost"
+    ],
+    "severity": 4
+  },
+  "U0164": {
+    "system": "CAN",
+    "description": "Lost Comm with HVAC",
+    "causes": [
+      "Climate module lost"
+    ],
+    "severity": 2
+  },
+  "U0200": {
+    "system": "CAN",
+    "description": "Lost Comm with RDC/TPM",
+    "causes": [
+      "Tire pressure module lost"
+    ],
+    "severity": 1
+  },
+  "U0221": {
+    "system": "CAN",
+    "description": "Lost Comm with SZL",
+    "causes": [
+      "Steering column module lost"
+    ],
+    "severity": 3
+  },
+  "U0322": {
+    "system": "CAN",
+    "description": "VIN Mismatch between Modules",
+    "causes": [
+      "ECU replaced without coding",
+      "VIN not programmed"
+    ],
+    "severity": 4
+  },
+  "U0323": {
+    "system": "CAN",
+    "description": "Coding Data Incompatible",
+    "causes": [
+      "Wrong ECU coding",
+      "Module mismatch"
+    ],
+    "severity": 3
+  },
+  "U0324": {
+    "system": "CAN",
+    "description": "ECU Not Configured",
+    "causes": [
+      "New ECU needs coding"
+    ],
+    "severity": 3
+  },
+  "U0331": {
+    "system": "CAN",
+    "description": "ECU Configuration Incomplete",
+    "causes": [
+      "Incomplete coding",
+      "Missing parameters"
+    ],
+    "severity": 3
+  },
+  "U0400": {
+    "system": "CAN",
+    "description": "Invalid Data Received",
+    "causes": [
+      "Corrupted CAN data",
+      "ECU faulty"
+    ],
+    "severity": 2
+  },
+  "B2000": {
+    "system": "SAM",
+    "description": "SAM Front Module Internal",
+    "causes": [
+      "SAM front module fault"
+    ],
+    "severity": 4
+  },
+  "B2001": {
+    "system": "SAM",
+    "description": "SAM Rear Module Internal",
+    "causes": [
+      "SAM rear module fault"
+    ],
+    "severity": 4
+  },
+  "B2003": {
+    "system": "SAM",
+    "description": "SAM Communication Bus",
+    "causes": [
+      "SAM CAN fault"
+    ],
+    "severity": 3
+  },
+  "B2010": {
+    "system": "EIS",
+    "description": "Electronic Ignition Switch",
+    "causes": [
+      "EIS module faulty",
+      "Key reader"
+    ],
+    "severity": 4
+  },
+  "B2011": {
+    "system": "EIS",
+    "description": "EIS Key Recognition",
+    "causes": [
+      "Key not recognized",
+      "Key damaged"
+    ],
+    "severity": 3
+  },
+  "B2012": {
+    "system": "EIS",
+    "description": "EIS Steering Lock Circuit",
+    "causes": [
+      "EIS steering lock faulty"
+    ],
+    "severity": 4
+  },
+  "B2013": {
+    "system": "EIS",
+    "description": "EIS Starter Circuit",
+    "causes": [
+      "EIS start relay faulty"
+    ],
+    "severity": 3
+  },
+  "B2015": {
+    "system": "EIS",
+    "description": "EIS Power Supply",
+    "causes": [
+      "EIS power fault",
+      "Fuse"
+    ],
+    "severity": 3
+  },
+  "B2020": {
+    "system": "SAM",
+    "description": "Central Locking Pump",
+    "causes": [
+      "DWA pump faulty",
+      "Leak"
+    ],
+    "severity": 3
+  },
+  "B2030": {
+    "system": "SAM",
+    "description": "Left Low Beam Circuit",
+    "causes": [
+      "Headlight faulty",
+      "SAM output"
+    ],
+    "severity": 3
+  },
+  "B2031": {
+    "system": "SAM",
+    "description": "Right Low Beam Circuit",
+    "causes": [
+      "Headlight faulty",
+      "SAM output"
+    ],
+    "severity": 3
+  },
+  "B2034": {
+    "system": "SAM",
+    "description": "Left Turn Signal Circuit",
+    "causes": [
+      "Turn signal faulty"
+    ],
+    "severity": 2
+  },
+  "B2035": {
+    "system": "SAM",
+    "description": "Right Turn Signal Circuit",
+    "causes": [
+      "Turn signal faulty"
+    ],
+    "severity": 2
+  },
+  "B2036": {
+    "system": "SAM",
+    "description": "Brake Light Circuit",
+    "causes": [
+      "Brake light faulty"
+    ],
+    "severity": 2
+  },
+  "B2037": {
+    "system": "SAM",
+    "description": "Tail Light Circuit",
+    "causes": [
+      "Tail light faulty"
+    ],
+    "severity": 2
+  },
+  "B2100": {
+    "system": "COMAND",
+    "description": "COMAND Module Internal",
+    "causes": [
+      "COMAND unit faulty"
+    ],
+    "severity": 3
+  },
+  "B2101": {
+    "system": "COMAND",
+    "description": "COMAND Display Circuit",
+    "causes": [
+      "Display faulty",
+      "LVDS cable"
+    ],
+    "severity": 3
+  },
+  "B2102": {
+    "system": "COMAND",
+    "description": "COMAND Communication Fault",
+    "causes": [
+      "MOST/CAN bus fault"
+    ],
+    "severity": 3
+  },
+  "B2103": {
+    "system": "COMAND",
+    "description": "COMAND HDD/SDD Fault",
+    "causes": [
+      "Hard drive corrupted",
+      "Navigation data"
+    ],
+    "severity": 2
+  },
+  "B2104": {
+    "system": "COMAND",
+    "description": "COMAND Amplifier Circuit",
+    "causes": [
+      "Amplifier faulty",
+      "Speaker output"
+    ],
+    "severity": 2
+  },
+  "100001": {
+    "system": "DME",
+    "description": "CAN communication fault DME",
+    "causes": [
+      "CAN bus wiring",
+      "DME power supply",
+      "DME fault"
+    ],
+    "severity": 4
+  },
+  "100101": {
+    "system": "DME",
+    "description": "CAN timeout EGS",
+    "causes": [
+      "EGS fault",
+      "CAN bus wiring"
+    ],
+    "severity": 3
+  },
+  "100201": {
+    "system": "DME",
+    "description": "CAN timeout DSC",
+    "causes": [
+      "DSC fault",
+      "CAN bus wiring"
+    ],
+    "severity": 3
+  },
+  "100301": {
+    "system": "DME",
+    "description": "CAN timeout EPS",
+    "causes": [
+      "EPS fault",
+      "CAN bus wiring"
+    ],
+    "severity": 3
+  },
+  "CC0011": {
+    "system": "DME",
+    "description": "Misfire multiple cylinders with catalyst damage",
+    "causes": [
+      "Ignition system",
+      "Fuel injectors",
+      "Compression loss"
+    ],
+    "severity": 5
+  },
+  "CC0012": {
+    "system": "DME",
+    "description": "Catalyst damaging misfire",
+    "causes": [
+      "Ignition coil",
+      "Spark plug",
+      "Injector"
+    ],
+    "severity": 5
+  },
+  "CC0013": {
+    "system": "DME",
+    "description": "Fuel injection cut-off",
+    "causes": [
+      "DME fault",
+      "Wiring harness"
+    ],
+    "severity": 4
+  },
+  "CC0014": {
+    "system": "DME",
+    "description": "Injector cylinder cut-off",
+    "causes": [
+      "Injector stuck",
+      "DME output stage"
+    ],
+    "severity": 4
+  },
+  "DSC001": {
+    "system": "DSC",
+    "description": "Dynamic Stability Control pump motor",
+    "causes": [
+      "DSC pump faulty",
+      "Relay fault",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "DSC002": {
+    "system": "DSC",
+    "description": "Yaw rate sensor implausible",
+    "causes": [
+      "Sensor fault",
+      "Alignment",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "DSC003": {
+    "system": "DSC",
+    "description": "Lateral acceleration sensor",
+    "causes": [
+      "Sensor fault",
+      "Wiring",
+      "DSC module"
+    ],
+    "severity": 3
+  },
+  "DSC004": {
+    "system": "DSC",
+    "description": "Longitudinal acceleration sensor",
+    "causes": [
+      "Sensor fault",
+      "Wiring",
+      "DSC module"
+    ],
+    "severity": 3
+  },
+  "DSC005": {
+    "system": "DSC",
+    "description": "Steering angle sensor not initialized",
+    "causes": [
+      "SZL fault",
+      "Battery disconnected",
+      "Need calibration"
+    ],
+    "severity": 2
+  },
+  "SRS001": {
+    "system": "SRS",
+    "description": "Driver airbag stage 1 resistance too high",
+    "causes": [
+      "Clockspring fault",
+      "Airbag connector",
+      "Wiring"
+    ],
+    "severity": 5
+  },
+  "SRS002": {
+    "system": "SRS",
+    "description": "Passenger airbag stage 1 resistance too high",
+    "causes": [
+      "Airbag connector",
+      "Wiring harness",
+      "Occupant mat"
+    ],
+    "severity": 5
+  },
+  "SRS003": {
+    "system": "SRS",
+    "description": "Seat belt pretensioner fault driver",
+    "causes": [
+      "Pretensioner fired",
+      "Wiring",
+      "ACM"
+    ],
+    "severity": 5
+  },
+  "SRS004": {
+    "system": "SRS",
+    "description": "Seat occupancy sensor fault",
+    "causes": [
+      "Sensor mat",
+      "Wiring",
+      "OCM"
+    ],
+    "severity": 4
+  },
+  "SRS005": {
+    "system": "SRS",
+    "description": "Side airbag fault left",
+    "causes": [
+      "Airbag fault",
+      "Wiring",
+      "ACM"
+    ],
+    "severity": 5
+  },
+  "SRS006": {
+    "system": "SRS",
+    "description": "Side airbag fault right",
+    "causes": [
+      "Airbag fault",
+      "Wiring",
+      "ACM"
+    ],
+    "severity": 5
+  },
+  "FRM001": {
+    "system": "FRM",
+    "description": "Light module LIN bus communication fault",
+    "causes": [
+      "FRM fault",
+      "LIN wiring",
+      "Lights"
+    ],
+    "severity": 3
+  },
+  "FRM002": {
+    "system": "FRM",
+    "description": "Footwell module power supply",
+    "causes": [
+      "FRM fault",
+      "Battery discharge",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "FRM003": {
+    "system": "FRM",
+    "description": "Adaptive headlight leveling fault",
+    "causes": [
+      "Level sensor",
+      "Headlight motor",
+      "FRM"
+    ],
+    "severity": 3
+  },
+  "FRM004": {
+    "system": "FRM",
+    "description": "Cornering light fault",
+    "causes": [
+      "Bulb",
+      "Wiring",
+      "FRM output"
+    ],
+    "severity": 2
+  },
+  "CAS001": {
+    "system": "CAS",
+    "description": "Start authorization fault",
+    "causes": [
+      "CAS fault",
+      "ELV fault",
+      "Key not recognized"
+    ],
+    "severity": 4
+  },
+  "CAS002": {
+    "system": "CAS",
+    "description": "ELV steering lock not released",
+    "causes": [
+      "ELV motor",
+      "CAS fault",
+      "Wiring"
+    ],
+    "severity": 5
+  },
+  "CAS003": {
+    "system": "CAS",
+    "description": "Key identification fault",
+    "causes": [
+      "Key battery",
+      "CAS antenna",
+      "CAS module"
+    ],
+    "severity": 3
+  },
+  "CAS004": {
+    "system": "CAS",
+    "description": "Terminal 15 relay fault",
+    "causes": [
+      "Relay stuck",
+      "CAS output",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "CAS005": {
+    "system": "CAS",
+    "description": "Terminal 30 relay fault",
+    "causes": [
+      "Relay stuck",
+      "CAS output",
+      "Fuse"
+    ],
+    "severity": 4
+  },
+  "KMB001": {
+    "system": "KOMBI",
+    "description": "Instrument cluster power supply",
+    "causes": [
+      "Cluster fault",
+      "Wiring",
+      "CAN bus"
+    ],
+    "severity": 3
+  },
+  "KMB002": {
+    "system": "KOMBI",
+    "description": "KOMBI CAN bus communication",
+    "causes": [
+      "CAN wiring",
+      "Cluster fault",
+      "BCM"
+    ],
+    "severity": 3
+  },
+  "KMB003": {
+    "system": "KOMBI",
+    "description": "Steering column module communication",
+    "causes": [
+      "SZL fault",
+      "CAN bus",
+      "KOMBI"
+    ],
+    "severity": 3
+  },
+  "IHK001": {
+    "system": "IHKA",
+    "description": "HVAC blower malfunction",
+    "causes": [
+      "Blower motor",
+      "Blower resistor",
+      "IHKA"
+    ],
+    "severity": 2
+  },
+  "IHK002": {
+    "system": "IHKA",
+    "description": "AC compressor shut-off",
+    "causes": [
+      "Pressure sensor",
+      "Compressor",
+      "AC relay"
+    ],
+    "severity": 3
+  },
+  "IHK003": {
+    "system": "IHKA",
+    "description": "Temperature flap actuator stuck",
+    "causes": [
+      "Actuator motor",
+      "LIN bus",
+      "IHKA"
+    ],
+    "severity": 2
+  },
+  "IHK004": {
+    "system": "IHKA",
+    "description": "Ventilation flap actuator",
+    "causes": [
+      "Actuator stuck",
+      "LIN bus wiring"
+    ],
+    "severity": 2
+  },
+  "EGS001": {
+    "system": "EGS",
+    "description": "Transmission EEPROM checksum error",
+    "causes": [
+      "EGS fault",
+      "Firmware corruption",
+      "Power loss"
+    ],
+    "severity": 4
+  },
+  "EGS002": {
+    "system": "EGS",
+    "description": "Gear monitoring shift stuck",
+    "causes": [
+      "Valve body",
+      "EGS solenoid",
+      "Mechatronic"
+    ],
+    "severity": 4
+  },
+  "EGS003": {
+    "system": "EGS",
+    "description": "Transmission temperature too high",
+    "causes": [
+      "Low fluid",
+      "Torque converter",
+      "Cooling"
+    ],
+    "severity": 3
+  },
+  "EGS004": {
+    "system": "EGS",
+    "description": "Torque converter lock-up clutch stuck",
+    "causes": [
+      "TCC solenoid",
+      "Valve body",
+      "Fluid contamination"
+    ],
+    "severity": 3
+  },
+  "EGS005": {
+    "system": "EGS",
+    "description": "Transmission fluid degradation",
+    "causes": [
+      "Fluid change overdue",
+      "Internal wear"
+    ],
+    "severity": 2
+  },
+  "M001": {
+    "system": "ESP",
+    "description": "ESP control unit internal fault",
+    "causes": [
+      "ESP module fault",
+      "Power supply",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "M002": {
+    "system": "ESP",
+    "description": "Wheel speed sensor LF",
+    "causes": [
+      "Sensor gap",
+      "Tone ring damage",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "M003": {
+    "system": "ESP",
+    "description": "Wheel speed sensor RF",
+    "causes": [
+      "Sensor gap",
+      "Tone ring damage",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "M004": {
+    "system": "ESP",
+    "description": "Wheel speed sensor LR",
+    "causes": [
+      "Sensor gap",
+      "Tone ring damage",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "M005": {
+    "system": "ESP",
+    "description": "Wheel speed sensor RR",
+    "causes": [
+      "Sensor gap",
+      "Tone ring damage",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "M006": {
+    "system": "ESP",
+    "description": "Brake pressure sensor implausible",
+    "causes": [
+      "Sensor fault",
+      "ESP module",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "M007": {
+    "system": "ESP",
+    "description": "Steering angle sensor not calibrated",
+    "causes": [
+      "Calibration required",
+      "SAS module",
+      "Battery"
+    ],
+    "severity": 2
+  },
+  "M008": {
+    "system": "EIS",
+    "description": "Electronic Ignition Switch fault",
+    "causes": [
+      "EIS module",
+      "Key reader coil",
+      "Wiring"
+    ],
+    "severity": 4
+  },
+  "M009": {
+    "system": "EIS",
+    "description": "Key not recognized",
+    "causes": [
+      "Key battery",
+      "EIS antenna",
+      "Key coding"
+    ],
+    "severity": 3
+  },
+  "M010": {
+    "system": "EIS",
+    "description": "Steering lock motor fault",
+    "causes": [
+      "Motor stuck",
+      "EIS relay",
+      "Wiring"
+    ],
+    "severity": 5
+  },
+  "M011": {
+    "system": "SAM",
+    "description": "Signal acquisition module LF power supply",
+    "causes": [
+      "SAM fault",
+      "Wiring harness",
+      "Fuse"
+    ],
+    "severity": 3
+  },
+  "M012": {
+    "system": "SAM",
+    "description": "Signal acquisition module RF power supply",
+    "causes": [
+      "SAM fault",
+      "Wiring harness",
+      "Fuse"
+    ],
+    "severity": 3
+  },
+  "M013": {
+    "system": "SAM",
+    "description": "Lighting circuit fault",
+    "causes": [
+      "Bulb",
+      "SAM output",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "M014": {
+    "system": "NTG",
+    "description": "COMAND startup failure",
+    "causes": [
+      "NTG fault",
+      "Power supply",
+      "Cooling"
+    ],
+    "severity": 3
+  },
+  "M015": {
+    "system": "NTG",
+    "description": "GPS antenna fault",
+    "causes": [
+      "Antenna",
+      "Cable break",
+      "NTG connector"
+    ],
+    "severity": 2
+  },
+  "M016": {
+    "system": "NTG",
+    "description": "Bluetooth module communication",
+    "causes": [
+      "BT module fault",
+      "NTG fault",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "M017": {
+    "system": "AIRMATIC",
+    "description": "Air suspension compressor not running",
+    "causes": [
+      "Compressor",
+      "Relay",
+      "Leak in system"
+    ],
+    "severity": 3
+  },
+  "M018": {
+    "system": "AIRMATIC",
+    "description": "Air spring leak detected",
+    "causes": [
+      "Air spring",
+      "Valve block",
+      "O-ring"
+    ],
+    "severity": 4
+  },
+  "M019": {
+    "system": "AIRMATIC",
+    "description": "Ride height sensor fault",
+    "causes": [
+      "Sensor",
+      "Linkage",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "M020": {
+    "system": "AIRMATIC",
+    "description": "Pressure sensor implausible",
+    "causes": [
+      "Sensor fault",
+      "Compressor unit",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P0013": {
+    "system": "DME",
+    "description": "Exhaust Camshaft Position Actuator Circuit Bank 1",
+    "causes": [
+      "VANOS solenoid",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P0021": {
+    "system": "DME",
+    "description": "Intake Camshaft Position Timing Over-Advanced Bank 2",
+    "causes": [
+      "VANOS solenoid",
+      "Timing chain",
+      "Oil pressure"
+    ],
+    "severity": 3
+  },
+  "P0030": {
+    "system": "DME",
+    "description": "HO2S Heater Control Circuit Bank 1 Sensor 1",
+    "causes": [
+      "O2 sensor heater",
+      "Wiring",
+      "Fuse"
+    ],
+    "severity": 2
+  },
+  "P0031": {
+    "system": "DME",
+    "description": "HO2S Heater Control Circuit Low Bank 1 Sensor 1",
+    "causes": [
+      "O2 sensor short",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 2
+  },
+  "P0032": {
+    "system": "DME",
+    "description": "HO2S Heater Control Circuit High Bank 1 Sensor 1",
+    "causes": [
+      "O2 sensor open",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 2
+  },
+  "P0036": {
+    "system": "DME",
+    "description": "HO2S Heater Control Circuit Bank 1 Sensor 2",
+    "causes": [
+      "O2 sensor heater",
+      "Wiring",
+      "Fuse"
+    ],
+    "severity": 2
+  },
+  "P0050": {
+    "system": "DME",
+    "description": "HO2S Heater Control Circuit Bank 2 Sensor 1",
+    "causes": [
+      "O2 sensor heater",
+      "Wiring",
+      "Fuse"
+    ],
+    "severity": 2
+  },
+  "P0070": {
+    "system": "DME",
+    "description": "Ambient Air Temperature Sensor",
+    "causes": [
+      "Sensor fault",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 1
+  },
+  "P0090": {
+    "system": "DME",
+    "description": "Fuel Pressure Regulator Control Circuit",
+    "causes": [
+      "Regulator solenoid",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P010F": {
+    "system": "DME",
+    "description": "Mass Air Flow Sensor Correlation",
+    "causes": [
+      "MAF sensor",
+      "Air leak",
+      "Intake restriction"
+    ],
+    "severity": 3
+  },
+  "P0111": {
+    "system": "DME",
+    "description": "Intake Air Temperature Sensor Range/Performance",
+    "causes": [
+      "IAT sensor",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 1
+  },
+  "P0112": {
+    "system": "DME",
+    "description": "Intake Air Temperature Sensor Low Input",
+    "causes": [
+      "IAT sensor short",
+      "Wiring"
+    ],
+    "severity": 1
+  },
+  "P0113": {
+    "system": "DME",
+    "description": "Intake Air Temperature Sensor High Input",
+    "causes": [
+      "IAT sensor open",
+      "Wiring"
+    ],
+    "severity": 1
+  },
+  "P0125": {
+    "system": "DME",
+    "description": "Insufficient Coolant Temperature for Closed Loop Fuel Control",
+    "causes": [
+      "Thermostat stuck",
+      "Coolant level",
+      "ECT sensor"
+    ],
+    "severity": 2
+  },
+  "P0141": {
+    "system": "DME",
+    "description": "O2 Sensor Heater Circuit Bank 1 Sensor 2",
+    "causes": [
+      "Heater element",
+      "Wiring",
+      "Fuse"
+    ],
+    "severity": 2
+  },
+  "P0155": {
+    "system": "DME",
+    "description": "O2 Sensor Heater Circuit Bank 2 Sensor 1",
+    "causes": [
+      "Heater element",
+      "Wiring",
+      "Fuse"
+    ],
+    "severity": 2
+  },
+  "P0161": {
+    "system": "DME",
+    "description": "O2 Sensor Heater Circuit Bank 2 Sensor 2",
+    "causes": [
+      "Heater element",
+      "Wiring",
+      "Fuse"
+    ],
+    "severity": 2
+  },
+  "P0240": {
+    "system": "DME",
+    "description": "Turbocharger Wastegate Solenoid",
+    "causes": [
+      "Solenoid stuck",
+      "Wiring",
+      "Boost control"
+    ],
+    "severity": 3
+  },
+  "P0326": {
+    "system": "DME",
+    "description": "Knock Sensor Range/Performance Bank 1",
+    "causes": [
+      "Sensor loose",
+      "Engine noise",
+      "Wiring"
+    ],
+    "severity": 2
+  },
+  "P0332": {
+    "system": "DME",
+    "description": "Knock Sensor Circuit Bank 2",
+    "causes": [
+      "Sensor fault",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P0421": {
+    "system": "DME",
+    "description": "Catalyst Bank 1 Efficiency Threshold",
+    "causes": [
+      "Catalytic converter",
+      "O2 sensor",
+      "Exhaust leak"
+    ],
+    "severity": 3
+  },
+  "P0431": {
+    "system": "DME",
+    "description": "Catalyst Bank 2 Efficiency Threshold",
+    "causes": [
+      "Catalytic converter",
+      "O2 sensor",
+      "Exhaust leak"
+    ],
+    "severity": 3
+  },
+  "P0460": {
+    "system": "DME",
+    "description": "Fuel Level Sensor Circuit",
+    "causes": [
+      "Sensor fault",
+      "Wiring",
+      "Cluster"
+    ],
+    "severity": 1
+  },
+  "P052E": {
+    "system": "DME",
+    "description": "PCV Heater Control Circuit",
+    "causes": [
+      "PCV heater",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 1
+  },
+  "P0598": {
+    "system": "DME",
+    "description": "Thermostat Heater Low",
+    "causes": [
+      "Thermostat short",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 2
+  },
+  "P0599": {
+    "system": "DME",
+    "description": "Thermostat Heater High",
+    "causes": [
+      "Thermostat open",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 2
+  },
+  "P0607": {
+    "system": "DME",
+    "description": "Control Module Performance",
+    "causes": [
+      "DME fault",
+      "Power supply",
+      "Communication"
+    ],
+    "severity": 3
+  },
+  "P06A1": {
+    "system": "DME",
+    "description": "MAP Sensor Circuit",
+    "causes": [
+      "MAP sensor",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 2
+  },
+  "P06DA": {
+    "system": "DME",
+    "description": "Oil Pressure Control Solenoid",
+    "causes": [
+      "Solenoid",
+      "Wiring",
+      "Oil level"
+    ],
+    "severity": 3
+  },
+  "P0712": {
+    "system": "EGS",
+    "description": "TFT Sensor Low Input",
+    "causes": [
+      "Sensor short",
+      "Wiring",
+      "EGS"
+    ],
+    "severity": 2
+  },
+  "P0713": {
+    "system": "EGS",
+    "description": "TFT Sensor High Input",
+    "causes": [
+      "Sensor open",
+      "Wiring",
+      "EGS"
+    ],
+    "severity": 2
+  },
+  "P0716": {
+    "system": "EGS",
+    "description": "Input Speed Sensor Range/Performance",
+    "causes": [
+      "Sensor",
+      "Turbine",
+      "EGS"
+    ],
+    "severity": 3
+  },
+  "P0721": {
+    "system": "EGS",
+    "description": "Output Speed Sensor Range/Performance",
+    "causes": [
+      "Sensor",
+      "Wiring",
+      "EGS"
+    ],
+    "severity": 3
+  },
+  "P0751": {
+    "system": "EGS",
+    "description": "Shift Solenoid A Stuck",
+    "causes": [
+      "Solenoid",
+      "Valve body",
+      "Fluid contamination"
+    ],
+    "severity": 4
+  },
+  "P0752": {
+    "system": "EGS",
+    "description": "Shift Solenoid A Stuck On",
+    "causes": [
+      "Solenoid",
+      "Valve body",
+      "EGS"
+    ],
+    "severity": 4
+  },
+  "P0753": {
+    "system": "EGS",
+    "description": "Shift Solenoid A Circuit",
+    "causes": [
+      "Solenoid",
+      "Wiring",
+      "EGS output"
+    ],
+    "severity": 3
+  },
+  "P0810": {
+    "system": "EGS",
+    "description": "Clutch Position Control Error",
+    "causes": [
+      "Hydraulic system",
+      "Clutch actuator",
+      "EGS"
+    ],
+    "severity": 4
+  },
+  "P133A": {
+    "system": "DME",
+    "description": "Valvetronic motor fault",
+    "causes": [
+      "Valvetronic motor",
+      "Wiring",
+      "DME eccentric shaft sensor"
+    ],
+    "severity": 4
+  },
+  "P133B": {
+    "system": "DME",
+    "description": "Valvetronic eccentric shaft sensor",
+    "causes": [
+      "Sensor fault",
+      "Timing",
+      "DME"
+    ],
+    "severity": 4
+  },
+  "P133C": {
+    "system": "DME",
+    "description": "Valvetronic system malfunction",
+    "causes": [
+      "Motor stall",
+      "Mechanical binding",
+      "DME"
+    ],
+    "severity": 4
+  },
+  "P1520": {
+    "system": "DME",
+    "description": "VANOS solenoid inlet bank 1",
+    "causes": [
+      "Solenoid",
+      "Wiring",
+      "Oil pressure",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P1525": {
+    "system": "DME",
+    "description": "VANOS solenoid exhaust bank 1",
+    "causes": [
+      "Solenoid",
+      "Wiring",
+      "Oil pressure",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P1530": {
+    "system": "DME",
+    "description": "VANOS solenoid inlet bank 2",
+    "causes": [
+      "Solenoid",
+      "Wiring",
+      "Oil pressure",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P1535": {
+    "system": "DME",
+    "description": "VANOS solenoid exhaust bank 2",
+    "causes": [
+      "Solenoid",
+      "Wiring",
+      "Oil pressure",
+      "DME"
+    ],
+    "severity": 3
+  },
+  "P203B": {
+    "system": "DME",
+    "description": "NOx Sensor Circuit Bank 1",
+    "causes": [
+      "NOx sensor",
+      "Heater",
+      "Wiring"
+    ],
+    "severity": 3
+  },
+  "P203C": {
+    "system": "DME",
+    "description": "NOx Sensor Slow Response",
+    "causes": [
+      "NOx sensor aging",
+      "Wiring",
+      "Exhaust leak"
+    ],
+    "severity": 2
+  },
+  "P20EE": {
+    "system": "DME",
+    "description": "SCR NOx Catalyst Efficiency",
+    "causes": [
+      "AdBlue quality",
+      "Injector clogged",
+      "SCR catalyst",
+      "NOx sensor"
+    ],
+    "severity": 4
+  },
+  "P2262": {
+    "system": "DME",
+    "description": "Boost Pressure not detected",
+    "causes": [
+      "Boost leak",
+      "Turbo failure",
+      "MAP sensor"
+    ],
+    "severity": 3
+  },
+  "P242F": {
+    "system": "DME",
+    "description": "DPF Ash Accumulation",
+    "causes": [
+      "DPF end of life",
+      "Oil consumption",
+      "CCV fault"
+    ],
+    "severity": 3
+  },
+  "P24A4": {
+    "system": "DME",
+    "description": "DPF Soot Sensor",
+    "causes": [
+      "Sensor fault",
+      "Wiring",
+      "DME"
+    ],
+    "severity": 2
+  },
+  "P24C5": {
+    "system": "DME",
+    "description": "AdBlue Injector Circuit",
+    "causes": [
+      "Injector",
+      "Wiring",
+      "SCR module"
+    ],
+    "severity": 3
+  },
+  "P24C6": {
+    "system": "DME",
+    "description": "AdBlue Injector Performance",
+    "causes": [
+      "Injector clogged",
+      "Wiring",
+      "Dosing unit"
+    ],
+    "severity": 3
+  },
+  "P24D1": {
+    "system": "DME",
+    "description": "AdBlue Pressure Sensor Circuit",
+    "causes": [
+      "Pressure sensor",
+      "Wiring",
+      "Dosing pump"
+    ],
+    "severity": 3
+  },
+  "P24E5": {
+    "system": "DME",
+    "description": "SCR Temperature Sensor Circuit",
+    "causes": [
+      "Temperature sensor",
+      "Wiring",
+      "Exhaust"
+    ],
+    "severity": 2
+  },
+  "U0102": {
+    "system": "CAN",
+    "description": "Lost Communication with TCM",
+    "causes": [
+      "TCM fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 4
+  },
+  "U0103": {
+    "system": "CAN",
+    "description": "Lost Communication with Gear Shift Module",
+    "causes": [
+      "GSM fault",
+      "CAN wiring",
+      "GSM power"
+    ],
+    "severity": 3
+  },
+  "U0104": {
+    "system": "CAN",
+    "description": "Lost Communication with Cruise Control",
+    "causes": [
+      "CCM fault",
+      "CAN wiring",
+      "CCM power"
+    ],
+    "severity": 2
+  },
+  "U0105": {
+    "system": "CAN",
+    "description": "Lost Communication with Fuel Injector Module",
+    "causes": [
+      "FIM fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 3
+  },
+  "U0106": {
+    "system": "CAN",
+    "description": "Lost Communication with Glow Plug Module",
+    "causes": [
+      "GPM fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 3
+  },
+  "U0107": {
+    "system": "CAN",
+    "description": "Lost Communication with Throttle Actuator",
+    "causes": [
+      "TAC fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 3
+  },
+  "U0108": {
+    "system": "CAN",
+    "description": "Lost Communication with A/C Module",
+    "causes": [
+      "IHKA fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 2
+  },
+  "U0109": {
+    "system": "CAN",
+    "description": "Lost Communication with Fuel Pump",
+    "causes": [
+      "EKP fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 4
+  },
+  "U0122": {
+    "system": "CAN",
+    "description": "Lost Communication with Vehicle Dynamics Module",
+    "causes": [
+      "VDM fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 3
+  },
+  "U0124": {
+    "system": "CAN",
+    "description": "Lost Communication with SAS Module",
+    "causes": [
+      "SZL fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 3
+  },
+  "U0125": {
+    "system": "CAN",
+    "description": "Lost Communication with Multi-axis Sensor",
+    "causes": [
+      "Sensor fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 3
+  },
+  "U0167": {
+    "system": "CAN",
+    "description": "Lost Communication with Immobilizer",
+    "causes": [
+      "CAS/EIS fault",
+      "CAN wiring",
+      "Power"
+    ],
+    "severity": 4
+  },
+  "U0199": {
+    "system": "CAN",
+    "description": "Lost Communication with Door Control",
+    "causes": [
+      "TMBF/TMBF fault",
+      "CAN wiring",
+      "LIN bus"
+    ],
+    "severity": 2
+  }
+}

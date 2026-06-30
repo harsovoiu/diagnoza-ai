@@ -1,0 +1,28 @@
+{
+  "ecu": "FRM",
+  "hex": "AA054D12000400000000",
+  "params": {
+    "KOMFORTSCHLIESSUNG_TRAP": "nicht_aktiv",
+    "REGEN_SCHLIESSEN": "nicht_aktiv",
+    "SCHLIESSEN_NACH_KOMP_FB": "nicht_aktiv",
+    "COMING_HOME_LEUCHTEN": "nicht_aktiv",
+    "WEGFAHRSPERRE_HELL_TFL": "nicht_aktiv",
+    "HELLIGKEIT_TAGFAHRLICHT": "wert_01",
+    "BLINKER_ZYKLEN_ANZAHL": "1",
+    "CORNERING_LIGHT": "nicht_aktiv",
+    "KOMFORTOEFFNEN_FB": "nicht_aktiv",
+    "KOMFORTSCHLIESSEN_FB": "nicht_aktiv",
+    "FENSTERHEBER_OFFEN_WARN": "nicht_aktiv",
+    "VERRIEGELN_AUTOMATISCH": "nicht_aktiv",
+    "ENTRIEGELN_AUS_ZUENDUNG": "nicht_aktiv",
+    "TUEROEFFNEN_WARNUNG": "nicht_aktiv",
+    "AUSSENSPIEGEL_KLAPPEN": "nicht_aktiv",
+    "START_STOP_MEMORY": "nicht_aktiv",
+    "GURTWARNUNG_DEAKTIV": "nicht_aktiv",
+    "HUBSCHIEBEDACH_KLAPPEN": "nicht_aktiv",
+    "RECHTSVERKEHR_LINKSVERKEHR": "rechts"
+  },
+  "marca": "BMW",
+  "model": "X5 (E70)",
+  "timestamp": "2026-06-27 18:17:05"
+}

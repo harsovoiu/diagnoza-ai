@@ -1,0 +1,28 @@
+⬡ SIMPTOM: ABS / ESP / DSC aprins în bord
+════════════════════════════════════════════════════════════
+CAUZE POSIBILE:
+  • Senzor viteză roată defect
+  • Inel ABS rupt / murdar
+  • Modul ABS/ESP defect
+  • Lichid frână scăzut
+  • Siguranță ABS arsă
+  • Baterie descărcată (tensiune joasă)
+
+DTC-URI ASOCIATE:
+  ⚠ C0031
+  ⚠ C0034
+  ⚠ C0035
+  ⚠ C0038
+  ⚠ C0040
+  ⚠ C0045
+  ⚠ C0050
+
+COMPONENTE DE VERIFICAT:
+  → Senzori viteză - impedanță + semnal
+  → Ineli ABS - stare fizică
+  → Lichid frână - nivel
+  → Siguranțe ABS
+  → Tensiune baterie
+
+RECOMANDARE:
+  Citiți DTC-urile modulului ABS. Cel mai des: senzor viteză defect.

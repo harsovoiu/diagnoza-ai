@@ -1,0 +1,1848 @@
+{
+  "0xF190": {
+    "name": "VIN",
+    "unit": "",
+    "format": "string",
+    "ecus": [
+      "DME",
+      "EGS",
+      "DSC",
+      "CAS",
+      "FRM",
+      "KOMBI",
+      "SRS",
+      "IHKA"
+    ],
+    "description": "Vehicle Identification Number (17 characters)"
+  },
+  "0xF180": {
+    "name": "Hardware Number",
+    "unit": "",
+    "format": "hex",
+    "ecus": [
+      "DME",
+      "EGS",
+      "DSC",
+      "CAS",
+      "FRM",
+      "KOMBI"
+    ],
+    "description": "ECU hardware part number"
+  },
+  "0xF1A0": {
+    "name": "Software Number",
+    "unit": "",
+    "format": "hex",
+    "ecus": [
+      "DME",
+      "EGS",
+      "DSC",
+      "CAS",
+      "FRM",
+      "KOMBI"
+    ],
+    "description": "ECU software part number"
+  },
+  "0xF1C0": {
+    "name": "Coding Data",
+    "unit": "",
+    "format": "hex",
+    "ecus": [
+      "DME",
+      "CAS",
+      "FRM",
+      "KOMBI"
+    ],
+    "description": "ECU coding data block"
+  },
+  "0x2211": {
+    "name": "Odometer",
+    "unit": "km",
+    "format": "uint32",
+    "ecus": [
+      "KOMBI",
+      "DME"
+    ],
+    "description": "Total vehicle mileage",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2212": {
+    "name": "Fuel Level",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "KOMBI",
+      "FRM"
+    ],
+    "description": "Current fuel tank level",
+    "formula": "round(v * 100 / 255, 1)"
+  },
+  "0x2213": {
+    "name": "Engine RPM",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Engine rotational speed",
+    "formula": "round(v * 0.25, 0)"
+  },
+  "0x2214": {
+    "name": "Vehicle Speed",
+    "unit": "km/h",
+    "format": "uint16",
+    "ecus": [
+      "DME",
+      "DSC",
+      "KOMBI"
+    ],
+    "description": "Current vehicle speed",
+    "formula": "round(v * 0.01, 1)"
+  },
+  "0x2215": {
+    "name": "Coolant Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Engine coolant temperature",
+    "formula": "v - 40"
+  },
+  "0x2216": {
+    "name": "Intake Air Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Intake air temperature",
+    "formula": "v - 40"
+  },
+  "0x2217": {
+    "name": "Ambient Air Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "IHKA",
+      "KOMBI"
+    ],
+    "description": "Outside air temperature",
+    "formula": "v - 40"
+  },
+  "0x2218": {
+    "name": "MAF Air Flow",
+    "unit": "kg/h",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Mass air flow rate",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2219": {
+    "name": "Throttle Position",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Electronic throttle position"
+  },
+  "0x221A": {
+    "name": "Accelerator Pedal Position",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Accelerator pedal angle"
+  },
+  "0x221B": {
+    "name": "Barometric Pressure",
+    "unit": "hPa",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Ambient barometric pressure"
+  },
+  "0x221C": {
+    "name": "Boost Pressure",
+    "unit": "hPa",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Turbo boost absolute pressure",
+    "formula": "round(v, 0)"
+  },
+  "0x221D": {
+    "name": "Fuel Rail Pressure",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Fuel rail absolute pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x221E": {
+    "name": "Engine Oil Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Engine oil temperature",
+    "formula": "v - 40"
+  },
+  "0x221F": {
+    "name": "Engine Load",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Calculated engine load"
+  },
+  "0x2220": {
+    "name": "Timing Advance",
+    "unit": "°BTDC",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Ignition timing advance",
+    "formula": "round(v * 0.5 - 64, 1)"
+  },
+  "0x2221": {
+    "name": "Fuel Trim Bank 1 ST",
+    "unit": "%",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Short term fuel trim bank 1"
+  },
+  "0x2222": {
+    "name": "Fuel Trim Bank 1 LT",
+    "unit": "%",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Long term fuel trim bank 1"
+  },
+  "0x2223": {
+    "name": "Fuel Trim Bank 2 ST",
+    "unit": "%",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Short term fuel trim bank 2"
+  },
+  "0x2224": {
+    "name": "Fuel Trim Bank 2 LT",
+    "unit": "%",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Long term fuel trim bank 2"
+  },
+  "0x2225": {
+    "name": "O2 Sensor B1S1 Voltage",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Oxygen sensor voltage bank 1 sensor 1",
+    "formula": "round(v * 0.005, 3)"
+  },
+  "0x2226": {
+    "name": "O2 Sensor B1S2 Voltage",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Oxygen sensor voltage bank 1 sensor 2",
+    "formula": "round(v * 0.005, 3)"
+  },
+  "0x2227": {
+    "name": "O2 Sensor B2S1 Voltage",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Oxygen sensor voltage bank 2 sensor 1",
+    "formula": "round(v * 0.005, 3)"
+  },
+  "0x2228": {
+    "name": "O2 Sensor B2S2 Voltage",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Oxygen sensor voltage bank 2 sensor 2",
+    "formula": "round(v * 0.005, 3)"
+  },
+  "0x2229": {
+    "name": "Calculated Lambda B1",
+    "unit": "",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Calculated lambda value bank 1",
+    "formula": "round(v * 0.0000305, 4)"
+  },
+  "0x222A": {
+    "name": "Calculated Lambda B2",
+    "unit": "",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Calculated lambda value bank 2",
+    "formula": "round(v * 0.0000305, 4)"
+  },
+  "0x222B": {
+    "name": "Battery Voltage",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "DME",
+      "CAS",
+      "KOMBI"
+    ],
+    "description": "System battery voltage",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x222C": {
+    "name": "Absolute Load",
+    "unit": "%",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Absolute engine load value",
+    "formula": "round(v * 0.01, 1)"
+  },
+  "0x222D": {
+    "name": "Relative Throttle Position",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Relative throttle position"
+  },
+  "0x222E": {
+    "name": "Commanded EGR",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Commanded EGR valve position",
+    "formula": "round(v * 100 / 255, 1)"
+  },
+  "0x222F": {
+    "name": "EGR Error",
+    "unit": "%",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "EGR flow error"
+  },
+  "0x2230": {
+    "name": "Fuel Level Sensor 1",
+    "unit": "L",
+    "format": "uint16",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Fuel level sensor 1 raw"
+  },
+  "0x2231": {
+    "name": "Catalyst Temperature B1",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Catalyst temperature bank 1",
+    "formula": "v * 2"
+  },
+  "0x2232": {
+    "name": "Catalyst Temperature B2",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Catalyst temperature bank 2",
+    "formula": "v * 2"
+  },
+  "0x2233": {
+    "name": "Injection Timing",
+    "unit": "µs",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Current injection duration"
+  },
+  "0x2234": {
+    "name": "Rail Pressure Actual",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Actual fuel rail pressure (diesel)",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2235": {
+    "name": "Rail Pressure Setpoint",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Target fuel rail pressure",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2236": {
+    "name": "Rail Pressure Controller",
+    "unit": "",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Rail pressure control deviation"
+  },
+  "0x2237": {
+    "name": "Boost Pressure Setpoint",
+    "unit": "hPa",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Target boost pressure",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2238": {
+    "name": "Charge Air Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Charge air cooler outlet temp",
+    "formula": "v - 40"
+  },
+  "0x2239": {
+    "name": "VANOS Intake Angle",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "VANOS intake camshaft actual angle",
+    "formula": "round((v - 128) * 0.5, 1)"
+  },
+  "0x223A": {
+    "name": "VANOS Exhaust Angle",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "VANOS exhaust camshaft actual angle",
+    "formula": "round((v - 128) * 0.5, 1)"
+  },
+  "0x223B": {
+    "name": "VANOS Intake Target",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "VANOS intake camshaft target angle",
+    "formula": "round((v - 128) * 0.5, 1)"
+  },
+  "0x223C": {
+    "name": "VANOS Exhaust Target",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "VANOS exhaust camshaft target angle",
+    "formula": "round((v - 128) * 0.5, 1)"
+  },
+  "0x223D": {
+    "name": "VANOS Intake PWM",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "VANOS intake solenoid PWM duty cycle"
+  },
+  "0x223E": {
+    "name": "VANOS Exhaust PWM",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "VANOS exhaust solenoid PWM duty cycle"
+  },
+  "0x223F": {
+    "name": "Valvetronic Position",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Valvetronic eccentric shaft position",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2240": {
+    "name": "Valvetronic Target",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Valvetronic target position",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2241": {
+    "name": "Valvetronic Motor Current",
+    "unit": "A",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Valvetronic actuator motor current",
+    "formula": "round(v * 0.001, 3)"
+  },
+  "0x2242": {
+    "name": "Turbine Speed",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Turbocharger turbine RPM"
+  },
+  "0x2243": {
+    "name": "Wastegate Position",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Turbo wastegate position"
+  },
+  "0x2244": {
+    "name": "Fuel Pressure Low",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Low pressure fuel system",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2245": {
+    "name": "Oil Level",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Engine oil level"
+  },
+  "0x2246": {
+    "name": "Oil Level Valid",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Oil level measurement valid flag"
+  },
+  "0x2247": {
+    "name": "Knock Cylinder 1",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 1"
+  },
+  "0x2248": {
+    "name": "Knock Cylinder 2",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 2"
+  },
+  "0x2249": {
+    "name": "Knock Cylinder 3",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 3"
+  },
+  "0x224A": {
+    "name": "Knock Cylinder 4",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 4"
+  },
+  "0x224B": {
+    "name": "Knock Cylinder 5",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 5"
+  },
+  "0x224C": {
+    "name": "Knock Cylinder 6",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 6"
+  },
+  "0x224D": {
+    "name": "Knock Cylinder 7",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 7"
+  },
+  "0x224E": {
+    "name": "Knock Cylinder 8",
+    "unit": "°",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Knock retard cylinder 8"
+  },
+  "0x224F": {
+    "name": "Catalyst Temperature Estimated",
+    "unit": "°C",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Calculated catalyst temperature",
+    "formula": "round(v * 0.1 - 40, 1)"
+  },
+  "0x2250": {
+    "name": "NOx Sensor B1",
+    "unit": "ppm",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "NOx concentration bank 1"
+  },
+  "0x2251": {
+    "name": "O2 Sensor Heater Duty B1S1",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "O2 sensor heater duty cycle"
+  },
+  "0x2252": {
+    "name": "O2 Sensor Heater Duty B1S2",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "O2 sensor heater bank 1 sensor 2"
+  },
+  "0x2253": {
+    "name": "DPF Differential Pressure",
+    "unit": "hPa",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "DPF differential pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2254": {
+    "name": "DPF Soot Mass",
+    "unit": "g",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Calculated soot mass in DPF",
+    "formula": "round(v * 0.001, 3)"
+  },
+  "0x2255": {
+    "name": "DPF Ash Mass",
+    "unit": "g",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Ash mass accumulated in DPF",
+    "formula": "round(v * 0.001, 3)"
+  },
+  "0x2256": {
+    "name": "DPF Temperature",
+    "unit": "°C",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "DPF inlet temperature",
+    "formula": "round(v * 0.1 - 40, 1)"
+  },
+  "0x2257": {
+    "name": "DPF Regeneration Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "0=Off, 1=Passive, 2=Active, 3=Interrupted"
+  },
+  "0x2258": {
+    "name": "SCR Temperature",
+    "unit": "°C",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "SCR catalyst temperature",
+    "formula": "round(v * 0.1 - 40, 1)"
+  },
+  "0x2259": {
+    "name": "AdBlue Level",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "DME"
+    ],
+    "description": "AdBlue tank fill level"
+  },
+  "0x225A": {
+    "name": "AdBlue Consumption",
+    "unit": "L/100km",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Average AdBlue consumption",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x225B": {
+    "name": "AdBlue Dosing Valve Temp",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "AdBlue dosing valve temperature",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2300": {
+    "name": "Transmission Gear",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Current gear (0=neutral, 1-8, 255=park)"
+  },
+  "0x2301": {
+    "name": "Transmission Selector Position",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "P=1, R=2, N=3, D=4, S/M=5"
+  },
+  "0x2302": {
+    "name": "Input Shaft Speed",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Torque converter turbine speed"
+  },
+  "0x2303": {
+    "name": "Output Shaft Speed",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Transmission output speed"
+  },
+  "0x2304": {
+    "name": "Transmission Fluid Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "ATF temperature",
+    "formula": "v - 40"
+  },
+  "0x2305": {
+    "name": "Torque Converter Slip",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Torque converter slip speed"
+  },
+  "0x2306": {
+    "name": "TCC Duty Cycle",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Torque converter clutch PWM"
+  },
+  "0x2307": {
+    "name": "Line Pressure",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Transmission line pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2308": {
+    "name": "Transmission Ratio",
+    "unit": "",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Current gear ratio",
+    "formula": "round(v * 0.001, 3)"
+  },
+  "0x2309": {
+    "name": "Clutch Slip Speed A",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Clutch A slip"
+  },
+  "0x230A": {
+    "name": "TCM Adaptation Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Transmission adaptation status"
+  },
+  "0x230B": {
+    "name": "Driving Mode",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "1=Comfort, 2=Sport, 3=Manual, 4=Eco"
+  },
+  "0x230C": {
+    "name": "Shift Time Last",
+    "unit": "ms",
+    "format": "uint16",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Duration of last gear shift"
+  },
+  "0x230D": {
+    "name": "Shift Quality",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Shift quality evaluation"
+  },
+  "0x230E": {
+    "name": "Torque Reduction Active",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Torque reduction during shift"
+  },
+  "0x230F": {
+    "name": "TCM ISN Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EGS"
+    ],
+    "description": "Individual Serial Number status"
+  },
+  "0x2400": {
+    "name": "Wheel Speed LF",
+    "unit": "km/h",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Left front wheel speed",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2401": {
+    "name": "Wheel Speed RF",
+    "unit": "km/h",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Right front wheel speed",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2402": {
+    "name": "Wheel Speed LR",
+    "unit": "km/h",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Left rear wheel speed",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2403": {
+    "name": "Wheel Speed RR",
+    "unit": "km/h",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Right rear wheel speed",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2404": {
+    "name": "Steering Wheel Angle",
+    "unit": "°",
+    "format": "int16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Steering wheel angle positive=left",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2405": {
+    "name": "Yaw Rate",
+    "unit": "°/s",
+    "format": "int16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Vehicle yaw rate",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2406": {
+    "name": "Lateral Acceleration",
+    "unit": "m/s²",
+    "format": "int16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Lateral acceleration",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2407": {
+    "name": "Longitudinal Acceleration",
+    "unit": "m/s²",
+    "format": "int16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Forward/backward acceleration",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2408": {
+    "name": "Brake Pressure MC",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Master cylinder brake pressure",
+    "formula": "round(v * 0.05, 2)"
+  },
+  "0x2409": {
+    "name": "Brake Pressure Wheel LF",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Wheel brake pressure LF",
+    "formula": "round(v * 0.05, 2)"
+  },
+  "0x240A": {
+    "name": "Brake Pressure Wheel RF",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Wheel brake pressure RF",
+    "formula": "round(v * 0.05, 2)"
+  },
+  "0x240B": {
+    "name": "Brake Pressure Wheel LR",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Wheel brake pressure LR",
+    "formula": "round(v * 0.05, 2)"
+  },
+  "0x240C": {
+    "name": "Brake Pressure Wheel RR",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Wheel brake pressure RR",
+    "formula": "round(v * 0.05, 2)"
+  },
+  "0x240D": {
+    "name": "DSC Intervention Active",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "0=off, 1=TCS active, 2=ABS active, 3=ESC active"
+  },
+  "0x240E": {
+    "name": "DSC Mode",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "0=On, 1=TRACTION, 2=OFF, 3=M Dynamic"
+  },
+  "0x240F": {
+    "name": "Vehicle Longitudinal Angle",
+    "unit": "°",
+    "format": "int16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Vehicle pitch angle",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2410": {
+    "name": "Vehicle Lateral Angle",
+    "unit": "°",
+    "format": "int16",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Vehicle roll angle",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2411": {
+    "name": "Brake Pad Wear LF",
+    "unit": "mm",
+    "format": "uint8",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Left front brake pad thickness",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2412": {
+    "name": "Brake Pad Wear RF",
+    "unit": "mm",
+    "format": "uint8",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Right front brake pad thickness",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2413": {
+    "name": "Brake Pad Wear LR",
+    "unit": "mm",
+    "format": "uint8",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Left rear brake pad thickness",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2414": {
+    "name": "Brake Pad Wear RR",
+    "unit": "mm",
+    "format": "uint8",
+    "ecus": [
+      "DSC"
+    ],
+    "description": "Right rear brake pad thickness",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2420": {
+    "name": "EPS Torque",
+    "unit": "Nm",
+    "format": "int16",
+    "ecus": [
+      "EPS"
+    ],
+    "description": "Steering assist torque",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2421": {
+    "name": "EPS Motor Current",
+    "unit": "A",
+    "format": "uint16",
+    "ecus": [
+      "EPS"
+    ],
+    "description": "EPS motor current",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2422": {
+    "name": "EPS Temperature",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "EPS"
+    ],
+    "description": "EPS module temperature",
+    "formula": "v - 40"
+  },
+  "0x2423": {
+    "name": "EPS Assist Level",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "EPS"
+    ],
+    "description": "Current assist level"
+  },
+  "0x2424": {
+    "name": "EPS Speed",
+    "unit": "rpm",
+    "format": "uint16",
+    "ecus": [
+      "EPS"
+    ],
+    "description": "EPS motor speed"
+  },
+  "0x2430": {
+    "name": "Vehicle Height LF",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Left front ride height"
+  },
+  "0x2431": {
+    "name": "Vehicle Height RF",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Right front ride height"
+  },
+  "0x2432": {
+    "name": "Vehicle Height LR",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Left rear ride height"
+  },
+  "0x2433": {
+    "name": "Vehicle Height RR",
+    "unit": "mm",
+    "format": "uint16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Right rear ride height"
+  },
+  "0x2434": {
+    "name": "Level Control Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "0=Off, 1=Leveling, 2=Low, 3=High, 4=Loading"
+  },
+  "0x2435": {
+    "name": "Reservoir Pressure",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Air tank pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2436": {
+    "name": "Compressor Runtime",
+    "unit": "s",
+    "format": "uint16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Compressor total runtime counter"
+  },
+  "0x2437": {
+    "name": "Compressor Temperature",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "EHC"
+    ],
+    "description": "Compressor temperature",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2500": {
+    "name": "Battery Voltage CAS",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "CAS"
+    ],
+    "description": "Battery voltage read by CAS",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2501": {
+    "name": "Ignition State",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "CAS"
+    ],
+    "description": "0=Off, 1=ACC, 2=Ign On, 3=Start"
+  },
+  "0x2502": {
+    "name": "Remote Key 1 Battery",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "CAS"
+    ],
+    "description": "Key 1 battery status 0=OK 1=Low"
+  },
+  "0x2503": {
+    "name": "Remote Key 2 Battery",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "CAS"
+    ],
+    "description": "Key 2 battery status"
+  },
+  "0x2504": {
+    "name": "Remote Key 3 Battery",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "CAS"
+    ],
+    "description": "Key 3 battery status"
+  },
+  "0x2505": {
+    "name": "Key 1 Present",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "CAS"
+    ],
+    "description": "Key 1 detected in vehicle"
+  },
+  "0x2506": {
+    "name": "Door Contact LF",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM",
+      "CAS"
+    ],
+    "description": "0=Closed, 1=Open"
+  },
+  "0x2507": {
+    "name": "Door Contact RF",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM",
+      "CAS"
+    ],
+    "description": "Door status right front"
+  },
+  "0x2508": {
+    "name": "Door Contact LR",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM",
+      "CAS"
+    ],
+    "description": "Door status left rear"
+  },
+  "0x2509": {
+    "name": "Door Contact RR",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM",
+      "CAS"
+    ],
+    "description": "Door status right rear"
+  },
+  "0x250A": {
+    "name": "Hood Contact",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM"
+    ],
+    "description": "Hood/bonnet open status"
+  },
+  "0x250B": {
+    "name": "Trunk Contact",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM"
+    ],
+    "description": "Trunk/boot open status"
+  },
+  "0x250C": {
+    "name": "Wiper Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM"
+    ],
+    "description": "Wiper current stage"
+  },
+  "0x250D": {
+    "name": "Light Switch Position",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM"
+    ],
+    "description": "0=Off, 1=Parking, 2=Low Beam, 3=Auto"
+  },
+  "0x250E": {
+    "name": "Interior Light Brightness",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "FRM"
+    ],
+    "description": "Interior lighting dim level"
+  },
+  "0x250F": {
+    "name": "Rain Sensor Intensity",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "FRM"
+    ],
+    "description": "Rain sensor detected rain level"
+  },
+  "0x2600": {
+    "name": "IHKA Set Temperature Left",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "Driver set temperature",
+    "formula": "round(v * 0.5 + 14, 1)"
+  },
+  "0x2601": {
+    "name": "IHKA Set Temperature Right",
+    "unit": "°C",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "Passenger set temperature",
+    "formula": "round(v * 0.5 + 14, 1)"
+  },
+  "0x2602": {
+    "name": "IHKA Interior Temp",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "Cabin air temperature",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2603": {
+    "name": "IHKA Evaporator Temp",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "AC evaporator temperature",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2604": {
+    "name": "IHKA Blower Speed",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "Blower fan speed level 0-10"
+  },
+  "0x2605": {
+    "name": "IHKA Compressor Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "AC compressor ON/OFF"
+  },
+  "0x2606": {
+    "name": "IHKA Air Distribution",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "0=Defrost, 1=Panel, 2=Footwell, 3=Bi-level"
+  },
+  "0x2607": {
+    "name": "IHKA Recirculation Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "0=Fresh air, 1=Recirc"
+  },
+  "0x2608": {
+    "name": "IHKA Refrigerant Pressure",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "AC high side pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2609": {
+    "name": "IHKA Heater Water Valve",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "Heater valve position"
+  },
+  "0x260A": {
+    "name": "IHKA Aux Heater Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "IHKA"
+    ],
+    "description": "PTC or fuel heater status"
+  },
+  "0x2700": {
+    "name": "SRS Driver Airbag Resistance",
+    "unit": "Ω",
+    "format": "uint16",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Driver airbag squib resistance",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2701": {
+    "name": "SRS Passenger Airbag Resistance",
+    "unit": "Ω",
+    "format": "uint16",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Passenger airbag squib resistance",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2702": {
+    "name": "SRS Belt Pretensioner Driver",
+    "unit": "Ω",
+    "format": "uint16",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Pretensioner resistance driver",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2703": {
+    "name": "SRS Belt Pretensioner Passenger",
+    "unit": "Ω",
+    "format": "uint16",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Pretensioner resistance passenger",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2704": {
+    "name": "SRS Seat Occupied Driver",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Driver seat occupancy"
+  },
+  "0x2705": {
+    "name": "SRS Seat Occupied Passenger",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Passenger seat occupancy"
+  },
+  "0x2706": {
+    "name": "SRS Passenger Seat Mat Status",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "0=Empty, 1=Child, 2=Adult"
+  },
+  "0x2707": {
+    "name": "SRS Warning Lamp",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "SRS"
+    ],
+    "description": "Airbag warning lamp state"
+  },
+  "0x2800": {
+    "name": "SZL Steering Angle Raw",
+    "unit": "°",
+    "format": "int16",
+    "ecus": [
+      "SZL"
+    ],
+    "description": "Raw steering angle from SZL",
+    "formula": "round(v * 0.1, 1)"
+  },
+  "0x2801": {
+    "name": "SZL Steering Torque",
+    "unit": "Nm",
+    "format": "int16",
+    "ecus": [
+      "SZL"
+    ],
+    "description": "Steering torque sensor",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2802": {
+    "name": "SZL Clock Spring Fault",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "SZL"
+    ],
+    "description": "Clock spring fault status"
+  },
+  "0x2900": {
+    "name": "Tire Pressure LF",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Left front tire pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2901": {
+    "name": "Tire Pressure RF",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Right front tire pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2902": {
+    "name": "Tire Pressure LR",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Left rear tire pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2903": {
+    "name": "Tire Pressure RR",
+    "unit": "bar",
+    "format": "uint16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Right rear tire pressure",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2904": {
+    "name": "Tire Temperature LF",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Tire temperature LF",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2905": {
+    "name": "Tire Temperature RF",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Tire temperature RF",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2906": {
+    "name": "Tire Temperature LR",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Tire temperature LR",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2907": {
+    "name": "Tire Temperature RR",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "Tire temperature RR",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2908": {
+    "name": "TPMS Pressure Warning",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "RDC"
+    ],
+    "description": "0=OK, 1=Low, 2=Flat, 3=Sensor faulty"
+  },
+  "0x2A00": {
+    "name": "Total Mileage",
+    "unit": "km",
+    "format": "uint32",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Total vehicle mileage (raw)"
+  },
+  "0x2A01": {
+    "name": "Average Speed",
+    "unit": "km/h",
+    "format": "uint16",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Average speed since last reset"
+  },
+  "0x2A02": {
+    "name": "Average Fuel Consumption",
+    "unit": "L/100km",
+    "format": "uint16",
+    "ecus": [
+      "KOMBI",
+      "DME"
+    ],
+    "description": "Average fuel consumption",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2A03": {
+    "name": "Instant Fuel Consumption",
+    "unit": "L/100km",
+    "format": "uint16",
+    "ecus": [
+      "DME"
+    ],
+    "description": "Instant fuel consumption",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2A04": {
+    "name": "Range",
+    "unit": "km",
+    "format": "uint16",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Estimated remaining range"
+  },
+  "0x2A05": {
+    "name": "Distance to Service",
+    "unit": "km",
+    "format": "uint16",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Remaining distance to service"
+  },
+  "0x2A06": {
+    "name": "Days to Service",
+    "unit": "days",
+    "format": "uint16",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Remaining days to service"
+  },
+  "0x2A07": {
+    "name": "Service Type Due",
+    "unit": "",
+    "format": "uint8",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "0=None, 1=Oil, 2=Brake Fluid, 3=Mixed"
+  },
+  "0x2A08": {
+    "name": "Outside Temperature",
+    "unit": "°C",
+    "format": "int16",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "External temperature display",
+    "formula": "round(v * 0.75 - 48, 1)"
+  },
+  "0x2A09": {
+    "name": "Battery SOC",
+    "unit": "%",
+    "format": "uint8",
+    "ecus": [
+      "KOMBI"
+    ],
+    "description": "Battery state of charge"
+  },
+  "0x2B00": {
+    "name": "SAM Voltage Terminal 30",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "SAM"
+    ],
+    "description": "SAM permanent power",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2B01": {
+    "name": "SAM Voltage Terminal 15",
+    "unit": "V",
+    "format": "uint16",
+    "ecus": [
+      "SAM"
+    ],
+    "description": "SAM ignition power",
+    "formula": "round(v * 0.01, 2)"
+  },
+  "0x2B02": {
+    "name": "SAM Current Consumption",
+    "unit": "mA",
+    "format": "uint16",
+    "ecus": [
+      "SAM"
+    ],
+    "description": "SAM standby current"
+  },
+  "0x2B03": {
+    "name": "SAM Light Output Current Left",
+    "unit": "mA",
+    "format": "uint16",
+    "ecus": [
+      "SAM"
+    ],
+    "description": "Left headlight current"
+  },
+  "0x2B04": {
+    "name": "SAM Light Output Current Right",
+    "unit": "mA",
+    "format": "uint16",
+    "ecus": [
+      "SAM"
+    ],
+    "description": "Right headlight current"
+  }
+}
